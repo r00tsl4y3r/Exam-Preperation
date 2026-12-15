@@ -8132,13 +8132,3713 @@ const D = [
   {...previousData[0], topics: historyModules.map(topic => ({
     ...topic, qs: topic.qs.map(q => q.legacy ? {...legacyModules[q.legacy], ...q, ...legacySources[q.id]} : q)
   })).filter(topic => topic.qs.length)},
-  previousData[1]
+  {...previousData[1], topics: [
+ {
+  "title": "Introduction to information security",
+  "qs": [
+   {
+    "id": "security-01",
+    "n": "01",
+    "t": "What is information security? Give one example of confidentiality, integrity, and availability.",
+    "a": [
+     [
+      "Purpose",
+      "Information security is the protection of information and the systems that store, process, or transmit it. Its three main goals are confidentiality, integrity, and availability. Together they form the CIA triad."
+     ],
+     [
+      "Confidentiality",
+      "Confidentiality means that only authorised people can access information. In a university portal, a student can see their own grades, while other students are blocked from seeing them."
+     ],
+     [
+      "Integrity",
+      "Integrity means information stays accurate and complete, and changes are made only with permission. Only authorised staff can update a grade, and the portal logs each change so it can be checked later."
+     ],
+     [
+      "Availability",
+      "Availability means authorised users can access information and services when needed. A standby server can keep the university portal working if the main server fails."
+     ]
+    ],
+    "m": [
+     [
+      "Purpose",
+      "Protect information and the systems that hold it.",
+      "What three goals make up the CIA triad?"
+     ],
+     [
+      "Confidentiality",
+      "Who can see it?",
+      "Which principle keeps other students from seeing your grades?"
+     ],
+     [
+      "Integrity",
+      "Is it correct?",
+      "Which principle protects grades against unauthorised changes?"
+     ],
+     [
+      "Availability",
+      "Can I use it when I need it?",
+      "Which principle does a standby server support?"
+     ]
+    ],
+    "f": [
+     "Protect information and the systems that hold it.",
+     "Who can see it?",
+     "Is it correct?",
+     "Can I use it when I need it?"
+    ],
+    "c": [
+     [
+      "What three goals make up the CIA triad?",
+      "Confidentiality, integrity, and availability",
+      [],
+      "Information security is the protection of information and the systems that store, process, or transmit it. Its three main goals are confidentiality, integrity, and availability. Together they form the CIA triad.",
+      "Purpose"
+     ],
+     [
+      "Which principle keeps other students from seeing your grades?",
+      "Confidentiality",
+      [],
+      "Confidentiality means that only authorised people can access information. In a university portal, a student can see their own grades, while other students are blocked from seeing them.",
+      "Confidentiality"
+     ],
+     [
+      "Which principle protects grades against unauthorised changes?",
+      "Integrity",
+      [],
+      "Integrity means information stays accurate and complete, and changes are made only with permission. Only authorised staff can update a grade, and the portal logs each change so it can be checked later.",
+      "Integrity"
+     ],
+     [
+      "Which principle does a standby server support?",
+      "Availability",
+      [],
+      "Availability means authorised users can access information and services when needed. A standby server can keep the university portal working if the main server fails.",
+      "Availability"
+     ]
+    ],
+    "links": [
+     [
+      "NIST · Information security glossary",
+      "https://csrc.nist.gov/glossary/term/information_security"
+     ]
+    ]
+   },
+   {
+    "id": "security-02",
+    "n": "02",
+    "t": "Explain how an asset, a threat, a vulnerability, and a risk are connected.",
+    "a": [
+     [
+      "Asset and threat",
+      "An asset is something valuable, such as student records. A threat is a potential cause of harm, such as an attacker attempting to access the records, or hardware failure that could make them unavailable."
+     ],
+     [
+      "Vulnerability",
+      "A vulnerability is a weakness in a system or process. An account protected by a reused password is an example. If someone obtains that password elsewhere, the weakness may let them access the university account."
+     ],
+     [
+      "Risk",
+      "Risk is the possibility and consequence of harm to the asset. In this example, someone could use the reused password to expose grades. Strong unique passwords and multifactor authentication reduce the chance of that outcome."
+     ]
+    ],
+    "m": [
+     [
+      "Asset and threat",
+      "Something valuable faces something harmful.",
+      "In this example, what is the asset?"
+     ],
+     [
+      "Vulnerability",
+      "What weakness makes harm possible?",
+      "What kind of weakness is password reuse?"
+     ],
+     [
+      "Risk",
+      "How likely and how harmful?",
+      "Which concept combines likelihood and impact?"
+     ]
+    ],
+    "f": [
+     "Something valuable faces something harmful.",
+     "What weakness makes harm possible?",
+     "How likely and how harmful?"
+    ],
+    "c": [
+     [
+      "In this example, what is the asset?",
+      "Student records",
+      [],
+      "An asset is something valuable, such as student records. A threat is a potential cause of harm, such as an attacker attempting to access the records, or hardware failure that could make them unavailable.",
+      "Asset and threat"
+     ],
+     [
+      "What kind of weakness is password reuse?",
+      "A vulnerability",
+      [],
+      "A vulnerability is a weakness in a system or process. An account protected by a reused password is an example. If someone obtains that password elsewhere, the weakness may let them access the university account.",
+      "Vulnerability"
+     ],
+     [
+      "Which concept combines likelihood and impact?",
+      "Risk",
+      [],
+      "Risk is the possibility and consequence of harm to the asset. In this example, someone could use the reused password to expose grades. Strong unique passwords and multifactor authentication reduce the chance of that outcome.",
+      "Risk"
+     ]
+    ],
+    "links": [
+     [
+      "NIST SP 800-30 · Risk assessments",
+      "https://csrc.nist.gov/pubs/sp/800/30/r1/final"
+     ]
+    ]
+   },
+   {
+    "id": "security-03",
+    "n": "03",
+    "t": "What is a computer network? What is a node? Compare the roles of a workstation, a server, and a network printer.",
+    "a": [
+     [
+      "Network and node",
+      "A computer network is a group of connected devices that exchange data or share resources. A node is a device or connection point that participates in the network. A laptop, server, and network printer can all be nodes."
+     ],
+     [
+      "Workstation and server",
+      "A workstation is a computer people use to do their work, such as writing documents or accessing a portal. A server provides resources or services to other devices, such as storing files or running the portal."
+     ],
+     [
+      "Network printer",
+      "A network printer receives print jobs from connected devices and produces physical copies. A workstation might send a document directly to the printer or through a print server that queues jobs for multiple users."
+     ]
+    ],
+    "m": [
+     [
+      "Network and node",
+      "Connected devices → communication and sharing.",
+      "What do you call a device that participates in a network?"
+     ],
+     [
+      "Workstation and server",
+      "A workstation requests. A server provides.",
+      "Which role provides shared files or applications?"
+     ],
+     [
+      "Network printer",
+      "Shared service → paper output.",
+      "What type of job does a network printer receive?"
+     ]
+    ],
+    "f": [
+     "Connected devices → communication and sharing.",
+     "A workstation requests. A server provides.",
+     "Shared service → paper output."
+    ],
+    "c": [
+     [
+      "What do you call a device that participates in a network?",
+      "A node",
+      [],
+      "A computer network is a group of connected devices that exchange data or share resources. A node is a device or connection point that participates in the network. A laptop, server, and network printer can all be nodes.",
+      "Network and node"
+     ],
+     [
+      "Which role provides shared files or applications?",
+      "A server",
+      [],
+      "A workstation is a computer people use to do their work, such as writing documents or accessing a portal. A server provides resources or services to other devices, such as storing files or running the portal.",
+      "Workstation and server"
+     ],
+     [
+      "What type of job does a network printer receive?",
+      "A print job",
+      [],
+      "A network printer receives print jobs from connected devices and produces physical copies. A workstation might send a document directly to the printer or through a print server that queues jobs for multiple users.",
+      "Network printer"
+     ]
+    ]
+   },
+   {
+    "id": "security-04",
+    "n": "04",
+    "t": "What are a header, a payload, and a trailer? Why is it useful to divide data into packets?",
+    "a": [
+     [
+      "Header",
+      "A header comes before the data and carries instructions or identifiers for the receiving system. Depending on the protocol, it can contain addresses, ports, or sequence information."
+     ],
+     [
+      "Payload and trailer",
+      "The payload is the data being carried at that layer. A trailer follows the payload when the protocol uses one. For example, the Ethernet frame check sequence helps the receiver detect accidental transmission errors."
+     ],
+     [
+      "Why divide data?",
+      "Packets allow several conversations to share a link. They also fit within the sizes that networks can carry. A reliable protocol such as TCP can retransmit missing data without sending the entire application message again."
+     ]
+    ],
+    "m": [
+     [
+      "Header",
+      "Control information at the start.",
+      "Where does a protocol put destination information such as an address?"
+     ],
+     [
+      "Payload and trailer",
+      "The data is carried. Some protocols add an ending check.",
+      "What is the data carried at a given layer called?"
+     ],
+     [
+      "Why divide data?",
+      "Share links → send manageable pieces.",
+      "When TCP detects missing data, what can it resend?"
+     ]
+    ],
+    "f": [
+     "Control information at the start.",
+     "The data is carried. Some protocols add an ending check.",
+     "Share links → send manageable pieces."
+    ],
+    "c": [
+     [
+      "Where does a protocol put destination information such as an address?",
+      "In the header",
+      [],
+      "A header comes before the data and carries instructions or identifiers for the receiving system. Depending on the protocol, it can contain addresses, ports, or sequence information.",
+      "Header"
+     ],
+     [
+      "What is the data carried at a given layer called?",
+      "The payload",
+      [],
+      "The payload is the data being carried at that layer. A trailer follows the payload when the protocol uses one. For example, the Ethernet frame check sequence helps the receiver detect accidental transmission errors.",
+      "Payload and trailer"
+     ],
+     [
+      "When TCP detects missing data, what can it resend?",
+      "The missing data",
+      [],
+      "Packets allow several conversations to share a link. They also fit within the sizes that networks can carry. A reliable protocol such as TCP can retransmit missing data without sending the entire application message again.",
+      "Why divide data?"
+     ]
+    ],
+    "links": [
+     [
+      "RFC 9293 · TCP",
+      "https://www.rfc-editor.org/rfc/rfc9293.html"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Protection of information resources",
+  "qs": [
+   {
+    "id": "security-05",
+    "n": "05",
+    "t": "How does the sensitivity of data affect the choice of security measures?",
+    "a": [
+     [
+      "Classify",
+      "Sensitivity describes how much harm disclosure, alteration, or loss could cause. A university timetable might be public. Examination results and medical records need stronger protection because harm from accidental disclosure is greater."
+     ],
+     [
+      "Match controls",
+      "Sensitive data usually needs stricter access rules, encryption when stored or sent, logging, and secure handling or disposal. Access should follow least privilege. Even public data needs integrity and availability protection, such as approved edits and recovery copies."
+     ]
+    ],
+    "m": [
+     [
+      "Classify",
+      "Public → internal → confidential.",
+      "What is the first step in choosing controls based on sensitivity?"
+     ],
+     [
+      "Match controls",
+      "Higher potential harm → tighter controls.",
+      "Which principle gives people only the access they need?"
+     ]
+    ],
+    "f": [
+     "Public → internal → confidential.",
+     "Higher potential harm → tighter controls."
+    ],
+    "c": [
+     [
+      "What is the first step in choosing controls based on sensitivity?",
+      "Classify the data",
+      [],
+      "Sensitivity describes how much harm disclosure, alteration, or loss could cause. A university timetable might be public. Examination results and medical records need stronger protection because harm from accidental disclosure is greater.",
+      "Classify"
+     ],
+     [
+      "Which principle gives people only the access they need?",
+      "Least privilege",
+      [],
+      "Sensitive data usually needs stricter access rules, encryption when stored or sent, logging, and secure handling or disposal. Access should follow least privilege. Even public data needs integrity and availability protection, such as approved edits and recovery copies.",
+      "Match controls"
+     ]
+    ],
+    "links": [
+     [
+      "NIST · Information security glossary",
+      "https://csrc.nist.gov/glossary/term/information_security"
+     ]
+    ]
+   },
+   {
+    "id": "security-06",
+    "n": "06",
+    "t": "Explain the roles of organisational, technical, and physical security measures in protecting information.",
+    "a": [
+     [
+      "Organisational",
+      "Organisational measures define how people work. For example, an access policy says who may see grades, who approves permissions, and how incidents should be reported."
+     ],
+     [
+      "Technical",
+      "Technical measures use technology to protect information. Access controls enforce permissions, encryption protects readable data, and logging records actions for review."
+     ],
+     [
+      "Physical",
+      "Physical measures protect buildings, devices, and media. Locked server rooms, access badges, and environmental safeguards make theft, tampering, and equipment damage less likely. All three types work together."
+     ]
+    ],
+    "m": [
+     [
+      "Organisational",
+      "Rules, responsibilities, and training.",
+      "Which category includes policies and staff training?"
+     ],
+     [
+      "Technical",
+      "Systems enforce the rules.",
+      "Which technical measure protects information from being read without a key?"
+     ],
+     [
+      "Physical",
+      "Protect the places and equipment.",
+      "Which category includes locked server rooms?"
+     ]
+    ],
+    "f": [
+     "Rules, responsibilities, and training.",
+     "Systems enforce the rules.",
+     "Protect the places and equipment."
+    ],
+    "c": [
+     [
+      "Which category includes policies and staff training?",
+      "Organisational",
+      [],
+      "Organisational measures define how people work. For example, an access policy says who may see grades, who approves permissions, and how incidents should be reported.",
+      "Organisational"
+     ],
+     [
+      "Which technical measure protects information from being read without a key?",
+      "Encryption",
+      [],
+      "Technical measures use technology to protect information. Access controls enforce permissions, encryption protects readable data, and logging records actions for review.",
+      "Technical"
+     ],
+     [
+      "Which category includes locked server rooms?",
+      "Physical",
+      [],
+      "Physical measures protect buildings, devices, and media. Locked server rooms, access badges, and environmental safeguards make theft, tampering, and equipment damage less likely. All three types work together.",
+      "Physical"
+     ]
+    ]
+   },
+   {
+    "id": "security-07",
+    "n": "07",
+    "t": "Explain the structure of an IPv4 address. What is an octet? How does the 32-bit length affect the number of possible addresses?",
+    "a": [
+     [
+      "Structure",
+      "An IPv4 address contains 32 bits. It is usually written as four decimal numbers separated by dots, for example 192.0.2.25. Each number is an octet, a group of eight bits, and ranges from 0 to 255."
+     ],
+     [
+      "Address space",
+      "Each bit can be 0 or 1, so 32 bits give 2³² possible values, or 4,294,967,296 addresses. Some blocks are reserved for special purposes, so the number available as ordinary public host addresses is smaller."
+     ]
+    ],
+    "m": [
+     [
+      "Structure",
+      "Four octets of eight bits.",
+      "How many bits are in one octet?"
+     ],
+     [
+      "Address space",
+      "Two choices per bit → 2³².",
+      "How many distinct bit patterns are there in IPv4?"
+     ]
+    ],
+    "f": [
+     "Four octets of eight bits.",
+     "Two choices per bit → 2³²."
+    ],
+    "c": [
+     [
+      "How many bits are in one octet?",
+      "8",
+      [],
+      "An IPv4 address contains 32 bits. It is usually written as four decimal numbers separated by dots, for example 192.0.2.25. Each number is an octet, a group of eight bits, and ranges from 0 to 255.",
+      "Structure"
+     ],
+     [
+      "How many distinct bit patterns are there in IPv4?",
+      "4,294,967,296",
+      [],
+      "Each bit can be 0 or 1, so 32 bits give 2³² possible values, or 4,294,967,296 addresses. Some blocks are reserved for special purposes, so the number available as ordinary public host addresses is smaller.",
+      "Address space"
+     ]
+    ],
+    "links": [
+     [
+      "RFC 791 · IPv4",
+      "https://www.rfc-editor.org/rfc/rfc791.html"
+     ]
+    ]
+   },
+   {
+    "id": "security-08",
+    "n": "08",
+    "t": "Explain the steps of encapsulation and decapsulation. At which network layers are TCP, IP, and Ethernet headers added?",
+    "a": [
+     [
+      "Sender",
+      "The transport layer adds a TCP header to application data, creating a segment. The network or internet layer adds an IP header, creating a packet. The data link layer adds an Ethernet header and a trailer, creating a frame. The physical layer transmits the bits."
+     ],
+     [
+      "Receiver",
+      "The receiving system processes and removes the Ethernet framing first. It then processes the IP header and passes the segment to TCP. TCP processes its header and delivers the reassembled bytes to the application. The reverse process is called decapsulation."
+     ]
+    ],
+    "m": [
+     [
+      "Sender",
+      "Application data → segment → packet → frame.",
+      "At which layer is the Ethernet header added?"
+     ],
+     [
+      "Receiver",
+      "Frame → packet → segment → application data.",
+      "What is removing the layers at the receiver called?"
+     ]
+    ],
+    "f": [
+     "Application data → segment → packet → frame.",
+     "Frame → packet → segment → application data."
+    ],
+    "c": [
+     [
+      "At which layer is the Ethernet header added?",
+      "Data link layer",
+      [],
+      "The transport layer adds a TCP header to application data, creating a segment. The network or internet layer adds an IP header, creating a packet. The data link layer adds an Ethernet header and a trailer, creating a frame. The physical layer transmits the bits.",
+      "Sender"
+     ],
+     [
+      "What is removing the layers at the receiver called?",
+      "Decapsulation",
+      [],
+      "The receiving system processes and removes the Ethernet framing first. It then processes the IP header and passes the segment to TCP. TCP processes its header and delivers the reassembled bytes to the application. The reverse process is called decapsulation.",
+      "Receiver"
+     ]
+    ],
+    "links": [
+     [
+      "RFC 9293 · TCP",
+      "https://www.rfc-editor.org/rfc/rfc9293.html"
+     ],
+     [
+      "RFC 791 · IPv4",
+      "https://www.rfc-editor.org/rfc/rfc791.html"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Analysis of threats and risks",
+  "qs": [
+   {
+    "id": "security-09",
+    "n": "09",
+    "t": "Explain the main steps of an information security risk assessment.",
+    "a": [
+     [
+      "Prepare",
+      "Decide what system, data, and business activities are in scope. Identify the valuable assets, their owners, and the consequences if confidentiality, integrity, or availability is lost."
+     ],
+     [
+      "Assess",
+      "Identify threats, vulnerabilities, and existing controls. For each credible scenario, estimate how likely it is and how serious the consequences would be. Rank risks so the most important are addressed first."
+     ],
+     [
+      "Respond and review",
+      "Record and communicate the results. Decide whether to reduce, avoid, share, or accept each risk. Assign an owner and revisit the assessment when systems, controls, or threats change."
+     ]
+    ],
+    "m": [
+     [
+      "Prepare",
+      "Set scope → identify assets.",
+      "What should you define before identifying and scoring risks?"
+     ],
+     [
+      "Assess",
+      "Threats + weaknesses → likelihood and impact.",
+      "Which two dimensions help rank a risk?"
+     ],
+     [
+      "Respond and review",
+      "Assign an owner → act → reassess.",
+      "What should happen after systems or threats change?"
+     ]
+    ],
+    "f": [
+     "Set scope → identify assets.",
+     "Threats + weaknesses → likelihood and impact.",
+     "Assign an owner → act → reassess."
+    ],
+    "c": [
+     [
+      "What should you define before identifying and scoring risks?",
+      "The scope",
+      [],
+      "Decide what system, data, and business activities are in scope. Identify the valuable assets, their owners, and the consequences if confidentiality, integrity, or availability is lost.",
+      "Prepare"
+     ],
+     [
+      "Which two dimensions help rank a risk?",
+      "Likelihood and impact",
+      [],
+      "Identify threats, vulnerabilities, and existing controls. For each credible scenario, estimate how likely it is and how serious the consequences would be. Rank risks so the most important are addressed first.",
+      "Assess"
+     ],
+     [
+      "What should happen after systems or threats change?",
+      "Reassess the risks",
+      [],
+      "Record and communicate the results. Decide whether to reduce, avoid, share, or accept each risk. Assign an owner and revisit the assessment when systems, controls, or threats change.",
+      "Respond and review"
+     ]
+    ],
+    "links": [
+     [
+      "NIST SP 800-30 · Risk assessments",
+      "https://csrc.nist.gov/pubs/sp/800/30/r1/final"
+     ]
+    ]
+   },
+   {
+    "id": "security-10",
+    "n": "10",
+    "t": "Compare TCP and UDP. Explain how they start communication, keep data in order, send lost data again, and differ in header size.",
+    "a": [
+     [
+      "TCP",
+      "TCP uses a three-way handshake to establish a connection. Sequence numbers and acknowledgements help it deliver bytes in order and retransmit data when loss is detected. Its header is at least 20 bytes and can grow with options."
+     ],
+     [
+      "UDP",
+      "UDP sends independent datagrams without a transport handshake. UDP provides no built-in ordering, delivery guarantee, or retransmission, though an application can add these. Its header is always eight bytes."
+     ],
+     [
+      "Use cases",
+      "A file transfer benefits from ordered, reliable delivery. A real-time application may prefer to move on from late data and manage timing or loss itself. TCP and UDP suit different needs, and UDP does not guarantee lower latency by itself."
+     ]
+    ],
+    "m": [
+     [
+      "TCP",
+      "Connection → ordered, reliable byte stream.",
+      "What is the minimum TCP header size?"
+     ],
+     [
+      "UDP",
+      "Datagrams → eight-byte header.",
+      "What is the UDP header size?"
+     ],
+     [
+      "Use cases",
+      "Choose based on what the application needs.",
+      "Which protocol provides transport-level retransmission?"
+     ]
+    ],
+    "f": [
+     "Connection → ordered, reliable byte stream.",
+     "Datagrams → eight-byte header.",
+     "Choose based on what the application needs."
+    ],
+    "c": [
+     [
+      "What is the minimum TCP header size?",
+      "20 bytes",
+      [],
+      "TCP uses a three-way handshake to establish a connection. Sequence numbers and acknowledgements help it deliver bytes in order and retransmit data when loss is detected. Its header is at least 20 bytes and can grow with options.",
+      "TCP"
+     ],
+     [
+      "What is the UDP header size?",
+      "8 bytes",
+      [],
+      "UDP sends independent datagrams without a transport handshake. UDP provides no built-in ordering, delivery guarantee, or retransmission, though an application can add these. Its header is always eight bytes.",
+      "UDP"
+     ],
+     [
+      "Which protocol provides transport-level retransmission?",
+      "TCP",
+      [],
+      "A file transfer benefits from ordered, reliable delivery. A real-time application may prefer to move on from late data and manage timing or loss itself. TCP and UDP suit different needs, and UDP does not guarantee lower latency by itself.",
+      "Use cases"
+     ]
+    ],
+    "links": [
+     [
+      "RFC 9293 · TCP",
+      "https://www.rfc-editor.org/rfc/rfc9293.html"
+     ],
+     [
+      "RFC 768 · UDP",
+      "https://www.rfc-editor.org/rfc/rfc768.html"
+     ]
+    ]
+   },
+   {
+    "id": "security-11",
+    "n": "11",
+    "t": "Name the main fields in a UDP header. Explain the purpose of each field.",
+    "a": [
+     [
+      "Ports",
+      "The source port identifies the sending application's port and can be zero when unused. The destination port identifies the receiving application or service. Both fields have a length of 16 bits."
+     ],
+     [
+      "Length",
+      "The length field gives the total size of the UDP header and payload in bytes. Since the header is eight bytes, the minimum UDP length is eight."
+     ],
+     [
+      "Checksum",
+      "The checksum helps detect transmission corruption. It covers the UDP header and data, plus selected IP header information in a pseudo-header. UDP allows a zero checksum in IPv4 to indicate omission. IPv6 generally requires it."
+     ]
+    ],
+    "m": [
+     [
+      "Ports",
+      "Return address and receiving application.",
+      "Which field identifies the receiving application's port?"
+     ],
+     [
+      "Length",
+      "Header plus data.",
+      "Does the UDP length include its header?"
+     ],
+     [
+      "Checksum",
+      "Check for corruption.",
+      "Which field helps detect corruption?"
+     ]
+    ],
+    "f": [
+     "Return address and receiving application.",
+     "Header plus data.",
+     "Check for corruption."
+    ],
+    "c": [
+     [
+      "Which field identifies the receiving application's port?",
+      "Destination port",
+      [],
+      "The source port identifies the sending application's port and can be zero when unused. The destination port identifies the receiving application or service. Both fields have a length of 16 bits.",
+      "Ports"
+     ],
+     [
+      "Does the UDP length include its header?",
+      "Yes",
+      [],
+      "The length field gives the total size of the UDP header and payload in bytes. Since the header is eight bytes, the minimum UDP length is eight.",
+      "Length"
+     ],
+     [
+      "Which field helps detect corruption?",
+      "Checksum",
+      [],
+      "The checksum helps detect transmission corruption. It covers the UDP header and data, plus selected IP header information in a pseudo-header. UDP allows a zero checksum in IPv4 to indicate omission. IPv6 generally requires it.",
+      "Checksum"
+     ]
+    ],
+    "links": [
+     [
+      "RFC 768 · UDP",
+      "https://www.rfc-editor.org/rfc/rfc768.html"
+     ],
+     [
+      "RFC 8200 · IPv6",
+      "https://www.rfc-editor.org/rfc/rfc8200.html"
+     ]
+    ]
+   },
+   {
+    "id": "security-12",
+    "n": "12",
+    "t": "What is the difference between TCP flow control and congestion control? What problem does each one help prevent?",
+    "a": [
+     [
+      "Flow control",
+      "Flow control prevents a fast sender from overwhelming a slow receiver. The receiver advertises how much additional data it can accept using its receive window. The sender limits outstanding data accordingly."
+     ],
+     [
+      "Congestion control",
+      "Congestion control limits the load that the sender places on the network. The sender adjusts its congestion window using signals such as packet loss or explicit congestion notifications. This helps prevent overloaded links and growing queues."
+     ],
+     [
+      "How they work together",
+      "Both limits constrain the sender. If the receiver's window is smaller, the receiver is the bottleneck. If the congestion window is smaller, the network constraint dominates."
+     ]
+    ],
+    "m": [
+     [
+      "Flow control",
+      "Receiver: can you accept more?",
+      "Which TCP window reports receiver capacity?"
+     ],
+     [
+      "Congestion control",
+      "Network: can the path carry more?",
+      "Which TCP window responds to conditions on the network path?"
+     ],
+     [
+      "How they work together",
+      "Use the tighter limit.",
+      "Which type of control protects the receiver's buffer?"
+     ]
+    ],
+    "f": [
+     "Receiver: can you accept more?",
+     "Network: can the path carry more?",
+     "Use the tighter limit."
+    ],
+    "c": [
+     [
+      "Which TCP window reports receiver capacity?",
+      "Receive window",
+      [],
+      "Flow control prevents a fast sender from overwhelming a slow receiver. The receiver advertises how much additional data it can accept using its receive window. The sender limits outstanding data accordingly.",
+      "Flow control"
+     ],
+     [
+      "Which TCP window responds to conditions on the network path?",
+      "Congestion window",
+      [],
+      "Congestion control limits the load that the sender places on the network. The sender adjusts its congestion window using signals such as packet loss or explicit congestion notifications. This helps prevent overloaded links and growing queues.",
+      "Congestion control"
+     ],
+     [
+      "Which type of control protects the receiver's buffer?",
+      "Flow control",
+      [],
+      "Both limits constrain the sender. If the receiver's window is smaller, the receiver is the bottleneck. If the congestion window is smaller, the network constraint dominates.",
+      "How they work together"
+     ]
+    ],
+    "links": [
+     [
+      "RFC 9293 · TCP",
+      "https://www.rfc-editor.org/rfc/rfc9293.html"
+     ],
+     [
+      "RFC 5681 · TCP congestion control",
+      "https://www.rfc-editor.org/rfc/rfc5681.html"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Cryptography and data encryption",
+  "qs": [
+   {
+    "id": "security-13",
+    "n": "13",
+    "t": "Compare symmetric and asymmetric encryption. How do they work? What are their advantages, and where are they used?",
+    "a": [
+     [
+      "Symmetric",
+      "Symmetric encryption uses the same secret key to encrypt and decrypt. It is efficient for files, backups, and network traffic. The parties must establish and protect the shared key. AES is a common example."
+     ],
+     [
+      "Asymmetric",
+      "Asymmetric encryption uses related public and private keys. A recipient's public key can be used to encrypt, while the matching private key decrypts. It simplifies encrypting to a recipient without sharing a secret first. Authenticating the public key still matters."
+     ],
+     [
+      "Use together",
+      "Asymmetric operations are normally slower. Secure protocols commonly use public-key mechanisms for authentication or key establishment, then use fast symmetric encryption for application data."
+     ]
+    ],
+    "m": [
+     [
+      "Symmetric",
+      "One shared secret → fast for bulk data.",
+      "How many shared keys are used for one symmetric encrypt/decrypt operation?"
+     ],
+     [
+      "Asymmetric",
+      "Public and private key pair.",
+      "Which key does the recipient use to decrypt?"
+     ],
+     [
+      "Use together",
+      "Establish a secret → protect bulk data.",
+      "Which kind of encryption usually protects bulk application data?"
+     ]
+    ],
+    "f": [
+     "One shared secret → fast for bulk data.",
+     "Public and private key pair.",
+     "Establish a secret → protect bulk data."
+    ],
+    "c": [
+     [
+      "How many shared keys are used for one symmetric encrypt/decrypt operation?",
+      "One",
+      [],
+      "Symmetric encryption uses the same secret key to encrypt and decrypt. It is efficient for files, backups, and network traffic. The parties must establish and protect the shared key. AES is a common example.",
+      "Symmetric"
+     ],
+     [
+      "Which key does the recipient use to decrypt?",
+      "The private key",
+      [],
+      "Asymmetric encryption uses related public and private keys. A recipient's public key can be used to encrypt, while the matching private key decrypts. It simplifies encrypting to a recipient without sharing a secret first. Authenticating the public key still matters.",
+      "Asymmetric"
+     ],
+     [
+      "Which kind of encryption usually protects bulk application data?",
+      "Symmetric encryption",
+      [],
+      "Asymmetric operations are normally slower. Secure protocols commonly use public-key mechanisms for authentication or key establishment, then use fast symmetric encryption for application data.",
+      "Use together"
+     ]
+    ],
+    "links": [
+     [
+      "NIST FIPS 197 · AES",
+      "https://csrc.nist.gov/pubs/fips/197/final"
+     ],
+     [
+      "RFC 8446 · TLS 1.3",
+      "https://www.rfc-editor.org/rfc/rfc8446.html"
+     ]
+    ]
+   },
+   {
+    "id": "security-14",
+    "n": "14",
+    "t": "What are encryption, hashing, and digital signatures used for? Can they replace each other?",
+    "a": [
+     [
+      "Encryption",
+      "Encryption protects confidentiality. Someone with the appropriate key can recover the original plaintext. Authenticated encryption can also detect tampering when used correctly."
+     ],
+     [
+      "Hashing",
+      "Hashing produces a fixed-length digest from data. Recomputing the digest and comparing it to a trusted copy helps detect changes. A plain hash gives neither secrecy nor proof of who provided it."
+     ],
+     [
+      "Digital signature",
+      "A signer uses a private key. The matching public key verifies that the signed data has not changed and that the signature was made by the corresponding key holder. A signature does not hide the message. The three techniques serve different purposes."
+     ]
+    ],
+    "m": [
+     [
+      "Encryption",
+      "Hide the message → decrypt with a key.",
+      "Which operation is designed to be reversible with the right key?"
+     ],
+     [
+      "Hashing",
+      "Make a fingerprint → compare it.",
+      "What is the output of a hash function called?"
+     ],
+     [
+      "Digital signature",
+      "Sign privately → verify publicly.",
+      "Which key verifies a digital signature?"
+     ]
+    ],
+    "f": [
+     "Hide the message → decrypt with a key.",
+     "Make a fingerprint → compare it.",
+     "Sign privately → verify publicly."
+    ],
+    "c": [
+     [
+      "Which operation is designed to be reversible with the right key?",
+      "Encryption",
+      [],
+      "Encryption protects confidentiality. Someone with the appropriate key can recover the original plaintext. Authenticated encryption can also detect tampering when used correctly.",
+      "Encryption"
+     ],
+     [
+      "What is the output of a hash function called?",
+      "A digest",
+      [],
+      "Hashing produces a fixed-length digest from data. Recomputing the digest and comparing it to a trusted copy helps detect changes. A plain hash gives neither secrecy nor proof of who provided it.",
+      "Hashing"
+     ],
+     [
+      "Which key verifies a digital signature?",
+      "The public key",
+      [],
+      "A signer uses a private key. The matching public key verifies that the signed data has not changed and that the signature was made by the corresponding key holder. A signature does not hide the message. The three techniques serve different purposes.",
+      "Digital signature"
+     ]
+    ],
+    "links": [
+     [
+      "NIST FIPS 180-4 · Secure hash standard",
+      "https://csrc.nist.gov/pubs/fips/180-4/upd1/final"
+     ],
+     [
+      "NIST FIPS 186-5 · Digital signatures",
+      "https://csrc.nist.gov/pubs/fips/186-5/final"
+     ]
+    ]
+   },
+   {
+    "id": "security-15",
+    "n": "15",
+    "t": "The RSA public key is (n, e) = (33, 3). Encrypt the message m = 4.",
+    "a": [
+     [
+      "Formula",
+      "Textbook RSA encryption is c = m^e mod n. Here the message m is 4, the public exponent e is 3, and the modulus n is 33."
+     ],
+     [
+      "Calculation",
+      "Compute 4³ = 64. Divide 64 by 33. The quotient is 1 and the remainder is 64 − 33 = 31, so the ciphertext is c = 31. The small numbers illustrate arithmetic. Real RSA encryption uses standard padding and much larger keys."
+     ]
+    ],
+    "m": [
+     [
+      "Formula",
+      "Raise to e → reduce modulo n.",
+      "What operation is applied after exponentiation?"
+     ],
+     [
+      "Calculation",
+      "4³ = 64 → remainder 31.",
+      "What is the ciphertext?"
+     ]
+    ],
+    "f": [
+     "Raise to e → reduce modulo n.",
+     "4³ = 64 → remainder 31."
+    ],
+    "c": [
+     [
+      "What operation is applied after exponentiation?",
+      "Reduction modulo n",
+      [],
+      "Textbook RSA encryption is c = m^e mod n. Here the message m is 4, the public exponent e is 3, and the modulus n is 33.",
+      "Formula"
+     ],
+     [
+      "What is the ciphertext?",
+      "31",
+      [],
+      "Compute 4³ = 64. Divide 64 by 33. The quotient is 1 and the remainder is 64 − 33 = 31, so the ciphertext is c = 31. The small numbers illustrate arithmetic. Real RSA encryption uses standard padding and much larger keys.",
+      "Calculation"
+     ]
+    ],
+    "links": [
+     [
+      "RFC 8017 · RSA cryptography",
+      "https://www.rfc-editor.org/rfc/rfc8017.html"
+     ]
+    ]
+   },
+   {
+    "id": "security-16",
+    "n": "16",
+    "t": "In AES, a state byte is 0x57, and the matching round key byte is 0x83. Write both values as 8-bit binary numbers. Apply XOR. Write the result in binary and hexadecimal.",
+    "a": [
+     [
+      "Convert",
+      "0x57 is 0101 0111. 0x83 is 1000 0011. Grouping the bits into four-bit halves makes the conversion easier to check."
+     ],
+     [
+      "XOR",
+      "Apply XOR bit by bit. 01010111 XOR 10000011 gives 11010100. Group the result as 1101 0100, which is D followed by 4. The result is 0xD4. This byte operation illustrates AES AddRoundKey."
+     ]
+    ],
+    "m": [
+     [
+      "Convert",
+      "Every hex digit is four bits.",
+      "What is 0x83 in eight-bit binary?"
+     ],
+     [
+      "XOR",
+      "Different bits give 1. Equal bits give 0.",
+      "What is the XOR result in hexadecimal?"
+     ]
+    ],
+    "f": [
+     "Every hex digit is four bits.",
+     "Different bits give 1. Equal bits give 0."
+    ],
+    "c": [
+     [
+      "What is 0x83 in eight-bit binary?",
+      "10000011",
+      [],
+      "0x57 is 0101 0111. 0x83 is 1000 0011. Grouping the bits into four-bit halves makes the conversion easier to check.",
+      "Convert"
+     ],
+     [
+      "What is the XOR result in hexadecimal?",
+      "0xD4",
+      [],
+      "Apply XOR bit by bit. 01010111 XOR 10000011 gives 11010100. Group the result as 1101 0100, which is D followed by 4. The result is 0xD4. This byte operation illustrates AES AddRoundKey.",
+      "XOR"
+     ]
+    ],
+    "links": [
+     [
+      "NIST FIPS 197 · AES",
+      "https://csrc.nist.gov/pubs/fips/197/final"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Identification and authentication mechanisms",
+  "qs": [
+   {
+    "id": "security-17",
+    "n": "17",
+    "t": "Explain the differences between identification, authentication, and authorisation. Use a system login as an example.",
+    "a": [
+     [
+      "Identify",
+      "A user identifies themselves by entering a username or account email. This tells the system which account they want to use."
+     ],
+     [
+      "Authenticate",
+      "Authentication verifies the claim, for example with a password and a security key. The system checks that the authenticators belong to that account."
+     ],
+     [
+      "Authorise",
+      "Authorisation checks the permissions associated with the authenticated account. A user can sign in successfully and still lack access to an administrator settings page."
+     ]
+    ],
+    "m": [
+     [
+      "Identify",
+      "Who do you claim to be?",
+      "Which step happens when a username is entered?"
+     ],
+     [
+      "Authenticate",
+      "Can you prove it?",
+      "Which step verifies the claimed identity?"
+     ],
+     [
+      "Authorise",
+      "What are you allowed to do?",
+      "Which step decides whether the admin page is accessible?"
+     ]
+    ],
+    "f": [
+     "Who do you claim to be?",
+     "Can you prove it?",
+     "What are you allowed to do?"
+    ],
+    "c": [
+     [
+      "Which step happens when a username is entered?",
+      "Identification",
+      [],
+      "A user identifies themselves by entering a username or account email. This tells the system which account they want to use.",
+      "Identify"
+     ],
+     [
+      "Which step verifies the claimed identity?",
+      "Authentication",
+      [],
+      "Authentication verifies the claim, for example with a password and a security key. The system checks that the authenticators belong to that account.",
+      "Authenticate"
+     ],
+     [
+      "Which step decides whether the admin page is accessible?",
+      "Authorisation",
+      [],
+      "Authorisation checks the permissions associated with the authenticated account. A user can sign in successfully and still lack access to an administrator settings page.",
+      "Authorise"
+     ]
+    ],
+    "links": [
+     [
+      "NIST SP 800-63B-4 · Authentication",
+      "https://csrc.nist.gov/pubs/sp/800/63/b/4/final"
+     ]
+    ]
+   },
+   {
+    "id": "security-18",
+    "n": "18",
+    "t": "What are authentication factors? Explain each type.",
+    "a": [
+     [
+      "Knowledge",
+      "A knowledge factor is a secret you can recall, such as a password or PIN. Two different passwords are still the same factor type."
+     ],
+     [
+      "Possession",
+      "A possession factor is something under your control, such as a security key or an authenticator device. The system asks you to demonstrate control of it."
+     ],
+     [
+      "Inherence",
+      "An inherence factor uses a physical or behavioural characteristic, such as a fingerprint or a face scan. Multifactor authentication combines different factor types. A fingerprint can also unlock a cryptographic authenticator on the device."
+     ]
+    ],
+    "m": [
+     [
+      "Knowledge",
+      "Something you know.",
+      "Which factor type is a PIN?"
+     ],
+     [
+      "Possession",
+      "Something you have.",
+      "Which factor type is a hardware security key?"
+     ],
+     [
+      "Inherence",
+      "Something you are.",
+      "How many factor types are used by a password and a PIN alone?"
+     ]
+    ],
+    "f": [
+     "Something you know.",
+     "Something you have.",
+     "Something you are."
+    ],
+    "c": [
+     [
+      "Which factor type is a PIN?",
+      "Knowledge",
+      [],
+      "A knowledge factor is a secret you can recall, such as a password or PIN. Two different passwords are still the same factor type.",
+      "Knowledge"
+     ],
+     [
+      "Which factor type is a hardware security key?",
+      "Possession",
+      [],
+      "A possession factor is something under your control, such as a security key or an authenticator device. The system asks you to demonstrate control of it.",
+      "Possession"
+     ],
+     [
+      "How many factor types are used by a password and a PIN alone?",
+      "One",
+      [],
+      "An inherence factor uses a physical or behavioural characteristic, such as a fingerprint or a face scan. Multifactor authentication combines different factor types. A fingerprint can also unlock a cryptographic authenticator on the device.",
+      "Inherence"
+     ]
+    ],
+    "links": [
+     [
+      "NIST SP 800-63B-4 · Authentication",
+      "https://csrc.nist.gov/pubs/sp/800/63/b/4/final"
+     ]
+    ]
+   },
+   {
+    "id": "security-19",
+    "n": "19",
+    "t": "Compare passwords, one-time codes, and biometric authentication. Think about security and ease of use.",
+    "a": [
+     [
+      "Password",
+      "A password is familiar, easy to change, and works on many devices. Its security suffers if it is short, reused, guessed, or phished. A password manager makes long, unique passwords easier to use."
+     ],
+     [
+      "One-time code",
+      "A one-time code is valid once or for a short time. Authenticator-generated codes require access to an enrolled device. SMS codes can also be exposed through number takeover, and typed codes can be relayed by phishing."
+     ],
+     [
+      "Biometrics",
+      "A fingerprint or face scan can be quick and convenient. Readings can fail, so a recovery method matters. A biometric characteristic is hard to replace if exposed. A device may use a biometric locally to unlock a stronger authenticator."
+     ]
+    ],
+    "m": [
+     [
+      "Password",
+      "Simple to use → can be reused or phished.",
+      "What tool helps users keep a different strong password for each account?"
+     ],
+     [
+      "One-time code",
+      "Short lifetime → a code can still be phished.",
+      "Does an authenticator code automatically prevent phishing?"
+     ],
+     [
+      "Biometrics",
+      "Fast and convenient → difficult to replace.",
+      "Which of the three methods uses an inherence factor?"
+     ]
+    ],
+    "f": [
+     "Simple to use → can be reused or phished.",
+     "Short lifetime → a code can still be phished.",
+     "Fast and convenient → difficult to replace."
+    ],
+    "c": [
+     [
+      "What tool helps users keep a different strong password for each account?",
+      "A password manager",
+      [],
+      "A password is familiar, easy to change, and works on many devices. Its security suffers if it is short, reused, guessed, or phished. A password manager makes long, unique passwords easier to use.",
+      "Password"
+     ],
+     [
+      "Does an authenticator code automatically prevent phishing?",
+      "No",
+      [],
+      "A one-time code is valid once or for a short time. Authenticator-generated codes require access to an enrolled device. SMS codes can also be exposed through number takeover, and typed codes can be relayed by phishing.",
+      "One-time code"
+     ],
+     [
+      "Which of the three methods uses an inherence factor?",
+      "Biometric authentication",
+      [],
+      "A fingerprint or face scan can be quick and convenient. Readings can fail, so a recovery method matters. A biometric characteristic is hard to replace if exposed. A device may use a biometric locally to unlock a stronger authenticator.",
+      "Biometrics"
+     ]
+    ],
+    "links": [
+     [
+      "NIST SP 800-63B-4 · Authentication",
+      "https://csrc.nist.gov/pubs/sp/800/63/b/4/final"
+     ]
+    ]
+   },
+   {
+    "id": "security-20",
+    "n": "20",
+    "t": "Explain identification, authentication, and authorisation when a student logs in to a university portal.",
+    "a": [
+     [
+      "Identify and authenticate",
+      "The student enters a student ID or university email to identify the account. The portal then checks the password, and may require an additional factor, to authenticate the student."
+     ],
+     [
+      "Authorise",
+      "After login, the portal checks permissions. The student can view their own grades and enrolment, while lecturers can enter grades for assigned classes. A student cannot edit grades or see other students' records without permission."
+     ]
+    ],
+    "m": [
+     [
+      "Identify and authenticate",
+      "Student ID → prove control.",
+      "What identifies the account in this example?"
+     ],
+     [
+      "Authorise",
+      "Apply the student's role.",
+      "What stops a signed-in student from editing grades?"
+     ]
+    ],
+    "f": [
+     "Student ID → prove control.",
+     "Apply the student's role."
+    ],
+    "c": [
+     [
+      "What identifies the account in this example?",
+      "The student ID or university email",
+      [],
+      "The student enters a student ID or university email to identify the account. The portal then checks the password, and may require an additional factor, to authenticate the student.",
+      "Identify and authenticate"
+     ],
+     [
+      "What stops a signed-in student from editing grades?",
+      "Authorisation",
+      [],
+      "After login, the portal checks permissions. The student can view their own grades and enrolment, while lecturers can enter grades for assigned classes. A student cannot edit grades or see other students' records without permission.",
+      "Authorise"
+     ]
+    ],
+    "links": [
+     [
+      "NIST SP 800-63B-4 · Authentication",
+      "https://csrc.nist.gov/pubs/sp/800/63/b/4/final"
+     ]
+    ]
+   },
+   {
+    "id": "security-21",
+    "n": "21",
+    "t": "A user account has many failed login attempts in a row. How would you investigate this event? Which security measures would you choose?",
+    "a": [
+     [
+      "Collect evidence",
+      "Review authentication logs for timestamps, account, source, failure reason, and any later successful login. Compare other accounts and check the service health. Ask the user whether they recently changed their password or have an app with old credentials."
+     ],
+     [
+      "Interpret and respond",
+      "Repeated failures can come from user error, a stale stored password, or password guessing. Apply rate limiting and MFA, alert on suspicious patterns, and avoid a blanket lockout that attackers could trigger against legitimate users. If compromise is supported by evidence, revoke sessions and reset credentials through a verified process."
+     ]
+    ],
+    "m": [
+     [
+      "Collect evidence",
+      "Who, when, where, and what result?",
+      "What should you look for after the run of failed attempts?"
+     ],
+     [
+      "Interpret and respond",
+      "Check ordinary causes → contain credible compromise.",
+      "Which control slows repeated login attempts?"
+     ]
+    ],
+    "f": [
+     "Who, when, where, and what result?",
+     "Check ordinary causes → contain credible compromise."
+    ],
+    "c": [
+     [
+      "What should you look for after the run of failed attempts?",
+      "A later successful login",
+      [],
+      "Review authentication logs for timestamps, account, source, failure reason, and any later successful login. Compare other accounts and check the service health. Ask the user whether they recently changed their password or have an app with old credentials.",
+      "Collect evidence"
+     ],
+     [
+      "Which control slows repeated login attempts?",
+      "Rate limiting",
+      [],
+      "Repeated failures can come from user error, a stale stored password, or password guessing. Apply rate limiting and MFA, alert on suspicious patterns, and avoid a blanket lockout that attackers could trigger against legitimate users. If compromise is supported by evidence, revoke sessions and reset credentials through a verified process.",
+      "Interpret and respond"
+     ]
+    ],
+    "links": [
+     [
+      "NIST SP 800-63B-4 · Authentication",
+      "https://csrc.nist.gov/pubs/sp/800/63/b/4/final"
+     ],
+     [
+      "NIST SP 800-61r3 · Incident response",
+      "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Protection of networks and systems",
+  "qs": [
+   {
+    "id": "security-22",
+    "n": "22",
+    "t": "What is a default gateway? What is the purpose of the 0.0.0.0/0 route?",
+    "a": [
+     [
+      "Gateway",
+      "A default gateway is usually the local router that a host sends traffic to when it needs to reach a remote network and lacks a more specific route. The host still sends directly to destinations it can reach on its own link."
+     ],
+     [
+      "Default route",
+      "The IPv4 prefix 0.0.0.0/0 matches every address because it fixes zero leading bits. Routing prefers the longest matching prefix, so the default route is chosen only when no more specific route applies."
+     ]
+    ],
+    "m": [
+     [
+      "Gateway",
+      "The next router for destinations outside the local network.",
+      "What device is usually a host's default gateway?"
+     ],
+     [
+      "Default route",
+      "Match everything as a fallback.",
+      "If both a /24 and a /0 match, which prefix is selected?"
+     ]
+    ],
+    "f": [
+     "The next router for destinations outside the local network.",
+     "Match everything as a fallback."
+    ],
+    "c": [
+     [
+      "What device is usually a host's default gateway?",
+      "A router",
+      [],
+      "A default gateway is usually the local router that a host sends traffic to when it needs to reach a remote network and lacks a more specific route. The host still sends directly to destinations it can reach on its own link.",
+      "Gateway"
+     ],
+     [
+      "If both a /24 and a /0 match, which prefix is selected?",
+      "/24",
+      [],
+      "The IPv4 prefix 0.0.0.0/0 matches every address because it fixes zero leading bits. Routing prefers the longest matching prefix, so the default route is chosen only when no more specific route applies.",
+      "Default route"
+     ]
+    ],
+    "links": [
+     [
+      "RFC 1812 · IPv4 router requirements",
+      "https://www.rfc-editor.org/rfc/rfc1812.html"
+     ]
+    ]
+   },
+   {
+    "id": "security-23",
+    "n": "23",
+    "t": "In a lab where you have permission to test, how would you check the results of an ARP spoofing test with Bettercap? Explain the network changes and possible security measures.",
+    "a": [
+     [
+      "Read the evidence",
+      "ARP links an IPv4 address to a MAC address on the local network. When reviewing an existing lab trace, compare the gateway's known MAC address with the mapping before and after the event. The gateway IP mapped to an unexpected MAC is consistent with ARP spoofing."
+     ],
+     [
+      "Interpret the impact",
+      "Misled devices may send local Ethernet frames to the wrong host. Traffic could be relayed or lost. Correlate timestamps, switch records, and reachability. A router swap or failover can also change a gateway MAC legitimately."
+     ],
+     [
+      "Defend",
+      "Dynamic ARP Inspection on supported switches can validate ARP messages using trusted bindings, often populated by DHCP snooping. Segmentation limits exposure. TLS helps protect application contents even if the traffic path is redirected."
+     ]
+    ],
+    "m": [
+     [
+      "Read the evidence",
+      "Baseline IP-to-MAC mapping → unexpected change.",
+      "What kind of mapping should you compare with the baseline?"
+     ],
+     [
+      "Interpret the impact",
+      "A false mapping can redirect or interrupt traffic.",
+      "Does an unexpected gateway MAC prove an attack on its own?"
+     ],
+     [
+      "Defend",
+      "Validate ARP bindings and reduce exposure.",
+      "Which switch feature validates ARP messages against trusted bindings?"
+     ]
+    ],
+    "f": [
+     "Baseline IP-to-MAC mapping → unexpected change.",
+     "A false mapping can redirect or interrupt traffic.",
+     "Validate ARP bindings and reduce exposure."
+    ],
+    "c": [
+     [
+      "What kind of mapping should you compare with the baseline?",
+      "IP-to-MAC mapping",
+      [],
+      "ARP links an IPv4 address to a MAC address on the local network. When reviewing an existing lab trace, compare the gateway's known MAC address with the mapping before and after the event. The gateway IP mapped to an unexpected MAC is consistent with ARP spoofing.",
+      "Read the evidence"
+     ],
+     [
+      "Does an unexpected gateway MAC prove an attack on its own?",
+      "No",
+      [],
+      "Misled devices may send local Ethernet frames to the wrong host. Traffic could be relayed or lost. Correlate timestamps, switch records, and reachability. A router swap or failover can also change a gateway MAC legitimately.",
+      "Interpret the impact"
+     ],
+     [
+      "Which switch feature validates ARP messages against trusted bindings?",
+      "Dynamic ARP Inspection",
+      [],
+      "Dynamic ARP Inspection on supported switches can validate ARP messages using trusted bindings, often populated by DHCP snooping. Segmentation limits exposure. TLS helps protect application contents even if the traffic path is redirected.",
+      "Defend"
+     ]
+    ],
+    "links": [
+     [
+      "Cisco · Dynamic ARP Inspection",
+      "https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/sec-crypto/fhs-sisf/fhs-and-sisf-configuration-guide/dynamic-arp-inspection.html"
+     ]
+    ]
+   },
+   {
+    "id": "security-24",
+    "n": "24",
+    "t": "During a DNS spoofing test with Bettercap, the device does not open the test server. What could cause this problem? Explain the steps you would take to check it.",
+    "a": [
+     [
+      "Separate the stages",
+      "Review the recorded lab evidence to see whether the client resolved the name, reached an address, and completed the web connection. A cached or different DNS answer can explain the address seen. If the observed address is correct for the expected service, availability, firewall rules, or a wrong port can still prevent a connection."
+     ],
+     [
+      "Check the service safely",
+      "Compare the trusted DNS result with the lab record, check the server's normal health and logs from an authorised workstation, and read the browser's exact error. With HTTPS, certificate and hostname checks can prevent a fake server from opening even when DNS points to it."
+     ]
+    ],
+    "m": [
+     [
+      "Separate the stages",
+      "Name lookup → network connection → application.",
+      "What three stages should you distinguish?"
+     ],
+     [
+      "Check the service safely",
+      "Confirm trusted DNS and normal reachability.",
+      "Which HTTPS safeguard checks whether the server matches the requested name?"
+     ]
+    ],
+    "f": [
+     "Name lookup → network connection → application.",
+     "Confirm trusted DNS and normal reachability."
+    ],
+    "c": [
+     [
+      "What three stages should you distinguish?",
+      "Name lookup, network connection, and application",
+      [],
+      "Review the recorded lab evidence to see whether the client resolved the name, reached an address, and completed the web connection. A cached or different DNS answer can explain the address seen. If the observed address is correct for the expected service, availability, firewall rules, or a wrong port can still prevent a connection.",
+      "Separate the stages"
+     ],
+     [
+      "Which HTTPS safeguard checks whether the server matches the requested name?",
+      "Certificate validation",
+      [],
+      "Compare the trusted DNS result with the lab record, check the server's normal health and logs from an authorised workstation, and read the browser's exact error. With HTTPS, certificate and hostname checks can prevent a fake server from opening even when DNS points to it.",
+      "Check the service safely"
+     ]
+    ],
+    "links": [
+     [
+      "RFC 4033 · DNS security introduction",
+      "https://www.rfc-editor.org/rfc/rfc4033.html"
+     ],
+     [
+      "RFC 8446 · TLS 1.3",
+      "https://www.rfc-editor.org/rfc/rfc8446.html"
+     ]
+    ]
+   },
+   {
+    "id": "security-25",
+    "n": "25",
+    "t": "Using BeEF as an example, explain the difference between affecting a browser and getting full access to an operating system.",
+    "a": [
+     [
+      "Browser scope",
+      "A BeEF demonstration models browser-side risk. Active code can interact with the page and other resources permitted by its origin and granted permissions. Same-origin restrictions and sandboxing limit that reach."
+     ],
+     [
+      "Operating-system scope",
+      "Operating-system control would mean wider access to files, processes, devices, or accounts. A page running a script is evidence of browser-context activity. System compromise would need independent evidence, such as unexpected processes or file changes verified on the endpoint."
+     ]
+    ],
+    "m": [
+     [
+      "Browser scope",
+      "A script can interact with what its browser context permits.",
+      "Which browser rule limits a script's access to other websites?"
+     ],
+     [
+      "Operating-system scope",
+      "System permissions are a separate boundary.",
+      "Does a browser hook alone prove operating-system control?"
+     ]
+    ],
+    "f": [
+     "A script can interact with what its browser context permits.",
+     "System permissions are a separate boundary."
+    ],
+    "c": [
+     [
+      "Which browser rule limits a script's access to other websites?",
+      "Same-origin policy",
+      [],
+      "A BeEF demonstration models browser-side risk. Active code can interact with the page and other resources permitted by its origin and granted permissions. Same-origin restrictions and sandboxing limit that reach.",
+      "Browser scope"
+     ],
+     [
+      "Does a browser hook alone prove operating-system control?",
+      "No",
+      [],
+      "Operating-system control would mean wider access to files, processes, devices, or accounts. A page running a script is evidence of browser-context activity. System compromise would need independent evidence, such as unexpected processes or file changes verified on the endpoint.",
+      "Operating-system scope"
+     ]
+    ],
+    "links": [
+     [
+      "BeEF project · Browser-focused framework",
+      "https://beefproject.github.io/beef/index.html"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Modern cyber threats and types of attacks",
+  "qs": [
+   {
+    "id": "security-26",
+    "n": "26",
+    "t": "How do phishing and other social engineering attacks trick people? Explain how to prevent these attacks.",
+    "a": [
+     [
+      "How it works",
+      "Social engineering persuades people to take an action. Phishing delivers the request through a misleading email, message, or site. An attacker may impersonate a university or bank, create urgency, and ask for a password, payment, or download."
+     ],
+     [
+      "Prevention",
+      "Use a known app, saved bookmark, or trusted contact number to verify unexpected requests. Report suspicious messages. Mail filtering, user training, and phishing-resistant MFA offer additional protection. A passkey or compatible security key helps bind authentication to the genuine site."
+     ]
+    ],
+    "m": [
+     [
+      "How it works",
+      "Trust + pressure → a rushed action.",
+      "What is it called when a deceptive message tries to make someone reveal information?"
+     ],
+     [
+      "Prevention",
+      "Pause → verify independently → report.",
+      "Which type of MFA is designed to resist fake login sites?"
+     ]
+    ],
+    "f": [
+     "Trust + pressure → a rushed action.",
+     "Pause → verify independently → report."
+    ],
+    "c": [
+     [
+      "What is it called when a deceptive message tries to make someone reveal information?",
+      "Phishing",
+      [],
+      "Social engineering persuades people to take an action. Phishing delivers the request through a misleading email, message, or site. An attacker may impersonate a university or bank, create urgency, and ask for a password, payment, or download.",
+      "How it works"
+     ],
+     [
+      "Which type of MFA is designed to resist fake login sites?",
+      "Phishing-resistant MFA",
+      [],
+      "Use a known app, saved bookmark, or trusted contact number to verify unexpected requests. Report suspicious messages. Mail filtering, user training, and phishing-resistant MFA offer additional protection. A passkey or compatible security key helps bind authentication to the genuine site.",
+      "Prevention"
+     ]
+    ],
+    "links": [
+     [
+      "CISA · Recognize and report phishing",
+      "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing"
+     ],
+     [
+      "NIST SP 800-63B-4 · Authentication",
+      "https://csrc.nist.gov/pubs/sp/800/63/b/4/final"
+     ]
+    ]
+   },
+   {
+    "id": "security-27",
+    "n": "27",
+    "t": "Compare DHCP spoofing and ARP spoofing. How can each attack affect network traffic?",
+    "a": [
+     [
+      "DHCP spoofing",
+      "A rogue DHCP server can give a client an incorrect gateway, DNS resolver, or IP configuration. Depending on what settings the client accepts, traffic may be sent to the wrong destination or connectivity may fail."
+     ],
+     [
+      "ARP spoofing",
+      "ARP spoofing misleads a local host about which MAC address belongs to an IP address, often the default gateway. Frames may be redirected or lost while the configured gateway IP remains the same."
+     ],
+     [
+      "Defence",
+      "DHCP snooping blocks untrusted server replies on appropriately configured switches. Dynamic ARP Inspection validates ARP messages using trusted bindings. Basic segmentation also limits who shares the local network."
+     ]
+    ],
+    "m": [
+     [
+      "DHCP spoofing",
+      "False network settings at lease time.",
+      "Which attack supplies clients with false gateway or DNS settings?"
+     ],
+     [
+      "ARP spoofing",
+      "False IP-to-MAC mapping on the local link.",
+      "Which protocol links IPv4 addresses to local MAC addresses?"
+     ],
+     [
+      "Defence",
+      "Trust DHCP ports and validate ARP bindings.",
+      "Which control filters replies from unauthorised DHCP servers?"
+     ]
+    ],
+    "f": [
+     "False network settings at lease time.",
+     "False IP-to-MAC mapping on the local link.",
+     "Trust DHCP ports and validate ARP bindings."
+    ],
+    "c": [
+     [
+      "Which attack supplies clients with false gateway or DNS settings?",
+      "DHCP spoofing",
+      [],
+      "A rogue DHCP server can give a client an incorrect gateway, DNS resolver, or IP configuration. Depending on what settings the client accepts, traffic may be sent to the wrong destination or connectivity may fail.",
+      "DHCP spoofing"
+     ],
+     [
+      "Which protocol links IPv4 addresses to local MAC addresses?",
+      "ARP",
+      [],
+      "ARP spoofing misleads a local host about which MAC address belongs to an IP address, often the default gateway. Frames may be redirected or lost while the configured gateway IP remains the same.",
+      "ARP spoofing"
+     ],
+     [
+      "Which control filters replies from unauthorised DHCP servers?",
+      "DHCP snooping",
+      [],
+      "DHCP snooping blocks untrusted server replies on appropriately configured switches. Dynamic ARP Inspection validates ARP messages using trusted bindings. Basic segmentation also limits who shares the local network.",
+      "Defence"
+     ]
+    ],
+    "links": [
+     [
+      "RFC 2131 · DHCP",
+      "https://www.rfc-editor.org/rfc/rfc2131.html"
+     ],
+     [
+      "Cisco · Dynamic ARP Inspection",
+      "https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/sec-crypto/fhs-sisf/fhs-and-sisf-configuration-guide/dynamic-arp-inspection.html"
+     ]
+    ]
+   },
+   {
+    "id": "security-28",
+    "n": "28",
+    "t": "Compare the information shown by the help and help net.recon commands.",
+    "a": [
+     [
+      "General help",
+      "In Bettercap, help lists available commands and modules and lets you see the session's general options. It is where you look when you need to know which feature to ask about."
+     ],
+     [
+      "Module help",
+      "help net.recon shows the commands, settings, and status information available for the net.recon host discovery module in that version of Bettercap. Think of the first command as an index and the second as one chapter."
+     ]
+    ],
+    "m": [
+     [
+      "General help",
+      "Overview of the session.",
+      "Which command gives the general overview?"
+     ],
+     [
+      "Module help",
+      "Details for one module.",
+      "Which command shows help for the host discovery module?"
+     ]
+    ],
+    "f": [
+     "Overview of the session.",
+     "Details for one module."
+    ],
+    "c": [
+     [
+      "Which command gives the general overview?",
+      "help",
+      [],
+      "In Bettercap, help lists available commands and modules and lets you see the session's general options. It is where you look when you need to know which feature to ask about.",
+      "General help"
+     ],
+     [
+      "Which command shows help for the host discovery module?",
+      "help net.recon",
+      [],
+      "help net.recon shows the commands, settings, and status information available for the net.recon host discovery module in that version of Bettercap. Think of the first command as an index and the second as one chapter.",
+      "Module help"
+     ]
+    ],
+    "links": [
+     [
+      "Bettercap · Interactive session",
+      "https://www.bettercap.org/usage/interactive_session/"
+     ],
+     [
+      "Bettercap · net.recon and metadata display",
+      "https://www.bettercap.org/modules/ethernet/netrecon/"
+     ]
+    ]
+   },
+   {
+    "id": "security-29",
+    "n": "29",
+    "t": "What is the purpose of set net.show.meta true? How can the extra information help an investigation?",
+    "a": [
+     [
+      "Display",
+      "The setting makes the net.show table include extra information already collected about endpoints. Depending on the evidence available, it can include names and advertised services. The setting changes what is displayed."
+     ],
+     [
+      "Investigation",
+      "A name or service can help match an address to an asset inventory or draw attention to an unfamiliar device. Compare findings with trusted logs or inventory because names and advertisements can be incomplete or misleading."
+     ]
+    ],
+    "m": [
+     [
+      "Display",
+      "Show collected endpoint metadata.",
+      "Which display does this setting affect?"
+     ],
+     [
+      "Investigation",
+      "Use metadata as a clue and corroborate it.",
+      "Does an advertised name prove a device's identity?"
+     ]
+    ],
+    "f": [
+     "Show collected endpoint metadata.",
+     "Use metadata as a clue and corroborate it."
+    ],
+    "c": [
+     [
+      "Which display does this setting affect?",
+      "net.show",
+      [],
+      "The setting makes the net.show table include extra information already collected about endpoints. Depending on the evidence available, it can include names and advertised services. The setting changes what is displayed.",
+      "Display"
+     ],
+     [
+      "Does an advertised name prove a device's identity?",
+      "No",
+      [],
+      "A name or service can help match an address to an asset inventory or draw attention to an unfamiliar device. Compare findings with trusted logs or inventory because names and advertisements can be incomplete or misleading.",
+      "Investigation"
+     ]
+    ],
+    "links": [
+     [
+      "Bettercap · net.recon and metadata display",
+      "https://www.bettercap.org/modules/ethernet/netrecon/"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Analysis of information security problems and decision making",
+  "qs": [
+   {
+    "id": "security-30",
+    "n": "30",
+    "t": "When you investigate a security problem, what is the difference between an observation, a possible explanation, and evidence?",
+    "a": [
+     [
+      "Observation and explanation",
+      "An observation is a fact noticed in the investigation, such as a run of failed logins. A possible explanation is a hypothesis, such as the user entering an old password or someone attempting to guess it."
+     ],
+     [
+      "Evidence",
+      "Evidence is reliable, relevant information used to test an explanation. A login log, a timestamped error, or a verified user report can help. Several log records may support one explanation without proving it conclusively."
+     ]
+    ],
+    "m": [
+     [
+      "Observation and explanation",
+      "What happened? What might explain it?",
+      "What is another word for a possible explanation to test?"
+     ],
+     [
+      "Evidence",
+      "What supports or weakens each explanation?",
+      "What is a timestamped login log used to test a hypothesis called?"
+     ]
+    ],
+    "f": [
+     "What happened? What might explain it?",
+     "What supports or weakens each explanation?"
+    ],
+    "c": [
+     [
+      "What is another word for a possible explanation to test?",
+      "A hypothesis",
+      [],
+      "An observation is a fact noticed in the investigation, such as a run of failed logins. A possible explanation is a hypothesis, such as the user entering an old password or someone attempting to guess it.",
+      "Observation and explanation"
+     ],
+     [
+      "What is a timestamped login log used to test a hypothesis called?",
+      "Evidence",
+      [],
+      "Evidence is reliable, relevant information used to test an explanation. A login log, a timestamped error, or a verified user report can help. Several log records may support one explanation without proving it conclusively.",
+      "Evidence"
+     ]
+    ],
+    "links": [
+     [
+      "NIST SP 800-61r3 · Incident response",
+      "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+     ]
+    ]
+   },
+   {
+    "id": "security-31",
+    "n": "31",
+    "t": "Users cannot log in to a system. What information would you collect to find out if the cause is a technical problem, wrong settings, or an attack?",
+    "a": [
+     [
+      "Scope and recent changes",
+      "Record error messages, timestamps, affected users, and whether the issue affects one application or the whole organisation. Check recent releases, password policy, service health, certificates, and identity-provider settings."
+     ],
+     [
+      "Compare evidence",
+      "Compare application and authentication logs, account lockouts, and failure rates. A global outage beginning at a configuration change suggests a technical cause. Unusual source patterns and failures across many accounts may suggest an attack. Confirm with service telemetry and user reports before acting."
+     ]
+    ],
+    "m": [
+     [
+      "Scope and recent changes",
+      "Who is affected, since when, and what changed?",
+      "What helps distinguish a single-account issue from a shared outage?"
+     ],
+     [
+      "Compare evidence",
+      "Outage, configuration error, or suspicious traffic?",
+      "Which records typically show sign-in outcomes and failure reasons?"
+     ]
+    ],
+    "f": [
+     "Who is affected, since when, and what changed?",
+     "Outage, configuration error, or suspicious traffic?"
+    ],
+    "c": [
+     [
+      "What helps distinguish a single-account issue from a shared outage?",
+      "The scope of affected users",
+      [],
+      "Record error messages, timestamps, affected users, and whether the issue affects one application or the whole organisation. Check recent releases, password policy, service health, certificates, and identity-provider settings.",
+      "Scope and recent changes"
+     ],
+     [
+      "Which records typically show sign-in outcomes and failure reasons?",
+      "Authentication logs",
+      [],
+      "Compare application and authentication logs, account lockouts, and failure rates. A global outage beginning at a configuration change suggests a technical cause. Unusual source patterns and failures across many accounts may suggest an attack. Confirm with service telemetry and user reports before acting.",
+      "Compare evidence"
+     ]
+    ],
+    "links": [
+     [
+      "NIST SP 800-61r3 · Incident response",
+      "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+     ]
+    ]
+   },
+   {
+    "id": "security-32",
+    "n": "32",
+    "t": "How do events.stream on and events.stream off change the display of events?",
+    "a": [
+     [
+      "On and off",
+      "In Bettercap, events.stream on enables the event streaming module, so reported events such as logs and endpoint changes can appear. events.stream off stops that stream. Other modules can continue to operate."
+     ],
+     [
+      "Interpretation",
+      "A quiet display after turning the stream off does not establish that the network had no activity. For an investigation, check which events were being recorded and where before drawing a conclusion."
+     ]
+    ],
+    "m": [
+     [
+      "On and off",
+      "Show live reports → quiet the live display.",
+      "Which command stops live event streaming?"
+     ],
+     [
+      "Interpretation",
+      "No live output is a display state.",
+      "Does disabling the stream prove network activity stopped?"
+     ]
+    ],
+    "f": [
+     "Show live reports → quiet the live display.",
+     "No live output is a display state."
+    ],
+    "c": [
+     [
+      "Which command stops live event streaming?",
+      "events.stream off",
+      [],
+      "In Bettercap, events.stream on enables the event streaming module, so reported events such as logs and endpoint changes can appear. events.stream off stops that stream. Other modules can continue to operate.",
+      "On and off"
+     ],
+     [
+      "Does disabling the stream prove network activity stopped?",
+      "No",
+      [],
+      "A quiet display after turning the stream off does not establish that the network had no activity. For an investigation, check which events were being recorded and where before drawing a conclusion.",
+      "Interpretation"
+     ]
+    ],
+    "links": [
+     [
+      "Bettercap · events.stream",
+      "https://www.bettercap.org/modules/core/eventsstream/"
+     ]
+    ]
+   },
+   {
+    "id": "security-33",
+    "n": "33",
+    "t": "What is the purpose of set net.show.meta true? How can the extra information help an investigation?",
+    "a": [
+     [
+      "Display",
+      "The setting makes the net.show table show additional endpoint details that the tool already has. These might include discovered hostnames or advertised services. It changes how the table presents the cached results."
+     ],
+     [
+      "Evidence",
+      "An unfamiliar service name might suggest an unrecorded device. Confirm by comparing inventory, DHCP lease records, and other authorised observations. A label alone does not identify a person or prove wrongdoing."
+     ]
+    ],
+    "m": [
+     [
+      "Display",
+      "Show collected endpoint metadata.",
+      "Does this setting by itself start a new scan?"
+     ],
+     [
+      "Evidence",
+      "Use the clue to test an explanation.",
+      "What type of trusted record can help identify a device's lease?"
+     ]
+    ],
+    "f": [
+     "Show collected endpoint metadata.",
+     "Use the clue to test an explanation."
+    ],
+    "c": [
+     [
+      "Does this setting by itself start a new scan?",
+      "No",
+      [],
+      "The setting makes the net.show table show additional endpoint details that the tool already has. These might include discovered hostnames or advertised services. It changes how the table presents the cached results.",
+      "Display"
+     ],
+     [
+      "What type of trusted record can help identify a device's lease?",
+      "A DHCP lease record",
+      [],
+      "An unfamiliar service name might suggest an unrecorded device. Confirm by comparing inventory, DHCP lease records, and other authorised observations. A label alone does not identify a person or prove wrongdoing.",
+      "Evidence"
+     ]
+    ],
+    "links": [
+     [
+      "Bettercap · net.recon and metadata display",
+      "https://www.bettercap.org/modules/ethernet/netrecon/"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Legal and regulatory framework of information security",
+  "qs": [
+   {
+    "id": "security-34",
+    "n": "34",
+    "t": "Compare a law, a standard, and an organisation's internal security policy.",
+    "a": [
+     [
+      "Law",
+      "A law is a government rule with legal effect. A data protection law may require organisations to secure personal data and fulfil reporting duties. Which law applies depends on jurisdiction and the organisation's activities."
+     ],
+     [
+      "Standard",
+      "A standard such as ISO/IEC 27001 defines requirements for an information security management system. A standard can become binding through a contract or regulation."
+     ],
+     [
+      "Policy",
+      "An internal policy sets rules for staff and systems, such as how to approve access or report an incident. It translates obligations and objectives into rules the organisation can apply and enforce."
+     ]
+    ],
+    "m": [
+     [
+      "Law",
+      "Legally binding in its jurisdiction.",
+      "Which of the three comes from a government and carries legal obligations?"
+     ],
+     [
+      "Standard",
+      "A shared benchmark.",
+      "Which example defines requirements for an information security management system?"
+     ],
+     [
+      "Policy",
+      "The organisation's own rules.",
+      "Which instrument might specify your help desk's account-reset procedure?"
+     ]
+    ],
+    "f": [
+     "Legally binding in its jurisdiction.",
+     "A shared benchmark.",
+     "The organisation's own rules."
+    ],
+    "c": [
+     [
+      "Which of the three comes from a government and carries legal obligations?",
+      "A law",
+      [],
+      "A law is a government rule with legal effect. A data protection law may require organisations to secure personal data and fulfil reporting duties. Which law applies depends on jurisdiction and the organisation's activities.",
+      "Law"
+     ],
+     [
+      "Which example defines requirements for an information security management system?",
+      "ISO/IEC 27001",
+      [],
+      "A standard such as ISO/IEC 27001 defines requirements for an information security management system. A standard can become binding through a contract or regulation.",
+      "Standard"
+     ],
+     [
+      "Which instrument might specify your help desk's account-reset procedure?",
+      "An internal security policy",
+      [],
+      "An internal policy sets rules for staff and systems, such as how to approve access or report an incident. It translates obligations and objectives into rules the organisation can apply and enforce.",
+      "Policy"
+     ]
+    ],
+    "links": [
+     [
+      "ISO · ISO/IEC 27001 overview",
+      "https://www.iso.org/standard/27001"
+     ]
+    ]
+   },
+   {
+    "id": "security-35",
+    "n": "35",
+    "t": "What is the purpose of the airmon-ng command? Why is the information about the interface, driver, and chipset useful?",
+    "a": [
+     [
+      "Purpose",
+      "Airmon-ng is part of Aircrack-ng and helps inspect wireless interfaces and manage monitor mode. Running its basic listing displays adapter information such as the interface name, driver, and chipset."
+     ],
+     [
+      "Compatibility",
+      "The interface name identifies which device you are looking at. The chipset describes the radio hardware. The driver is the software controlling it. Looking at both chipset and driver can explain why two adapters behave differently in a lab."
+     ]
+    ],
+    "m": [
+     [
+      "Purpose",
+      "See what wireless interfaces the system has.",
+      "Which field is the operating system's name for the adapter interface?"
+     ],
+     [
+      "Compatibility",
+      "Hardware plus driver determines support.",
+      "What two pieces help determine whether monitor mode is supported?"
+     ]
+    ],
+    "f": [
+     "See what wireless interfaces the system has.",
+     "Hardware plus driver determines support."
+    ],
+    "c": [
+     [
+      "Which field is the operating system's name for the adapter interface?",
+      "Interface",
+      [],
+      "Airmon-ng is part of Aircrack-ng and helps inspect wireless interfaces and manage monitor mode. Running its basic listing displays adapter information such as the interface name, driver, and chipset.",
+      "Purpose"
+     ],
+     [
+      "What two pieces help determine whether monitor mode is supported?",
+      "Chipset and driver",
+      [],
+      "The interface name identifies which device you are looking at. The chipset describes the radio hardware. The driver is the software controlling it. Looking at both chipset and driver can explain why two adapters behave differently in a lab.",
+      "Compatibility"
+     ]
+    ],
+    "links": [
+     [
+      "Aircrack-ng · Airmon-ng reference",
+      "https://aircrack-ng.org/doku.php?id=airmon-ng"
+     ]
+    ]
+   },
+   {
+    "id": "security-36",
+    "n": "36",
+    "t": "What does airmon-ng check check? How can the listed processes affect monitor mode?",
+    "a": [
+     [
+      "What it reports",
+      "The check subcommand lists running processes that might interfere with the wireless interface. NetworkManager or wpa_supplicant may appear on Linux. Listing a process gives a troubleshooting clue."
+     ],
+     [
+      "Why it matters",
+      "Normal network management may reconnect an adapter, change its channel, or manage a related interface on the same radio. This can produce channel changes or missed frames in a lab recording. Compare the intended setup with the current interface and driver state."
+     ]
+    ],
+    "m": [
+     [
+      "What it reports",
+      "Processes that may interfere with wireless testing.",
+      "Does the check subcommand itself stop those processes?"
+     ],
+     [
+      "Why it matters",
+      "Two processes may try to control the same radio.",
+      "Name one network management process that may appear."
+     ]
+    ],
+    "f": [
+     "Processes that may interfere with wireless testing.",
+     "Two processes may try to control the same radio."
+    ],
+    "c": [
+     [
+      "Does the check subcommand itself stop those processes?",
+      "No",
+      [],
+      "The check subcommand lists running processes that might interfere with the wireless interface. NetworkManager or wpa_supplicant may appear on Linux. Listing a process gives a troubleshooting clue.",
+      "What it reports"
+     ],
+     [
+      "Name one network management process that may appear.",
+      "NetworkManager",
+      [],
+      "Normal network management may reconnect an adapter, change its channel, or manage a related interface on the same radio. This can produce channel changes or missed frames in a lab recording. Compare the intended setup with the current interface and driver state.",
+      "Why it matters"
+     ]
+    ],
+    "links": [
+     [
+      "Aircrack-ng · Airmon-ng reference",
+      "https://aircrack-ng.org/doku.php?id=airmon-ng"
+     ]
+    ]
+   },
+   {
+    "id": "security-37",
+    "n": "37",
+    "t": "What is the purpose of airmon-ng stop wlan0mon? Which connection settings should you check after running it?",
+    "a": [
+     [
+      "Purpose",
+      "The command tells Airmon-ng to stop the monitor interface named wlan0mon. The managed interface name may differ afterward, depending on the operating system and driver."
+     ],
+     [
+      "Afterward",
+      "Check that a managed interface is available and enabled, the device has joined the expected Wi-Fi network, and it has a valid IP address, gateway, and DNS configuration. Verify ordinary connectivity and check whether the network manager needs to resume control."
+     ]
+    ],
+    "m": [
+     [
+      "Purpose",
+      "Exit monitor mode and restore ordinary use.",
+      "Which interface is being stopped in the example?"
+     ],
+     [
+      "Afterward",
+      "Interface → Wi-Fi → IP → gateway and DNS.",
+      "Which mode is used for ordinary Wi-Fi client access?"
+     ]
+    ],
+    "f": [
+     "Exit monitor mode and restore ordinary use.",
+     "Interface → Wi-Fi → IP → gateway and DNS."
+    ],
+    "c": [
+     [
+      "Which interface is being stopped in the example?",
+      "wlan0mon",
+      [],
+      "The command tells Airmon-ng to stop the monitor interface named wlan0mon. The managed interface name may differ afterward, depending on the operating system and driver.",
+      "Purpose"
+     ],
+     [
+      "Which mode is used for ordinary Wi-Fi client access?",
+      "Managed mode",
+      [],
+      "Check that a managed interface is available and enabled, the device has joined the expected Wi-Fi network, and it has a valid IP address, gateway, and DNS configuration. Verify ordinary connectivity and check whether the network manager needs to resume control.",
+      "Afterward"
+     ]
+    ],
+    "links": [
+     [
+      "Aircrack-ng · Airmon-ng reference",
+      "https://aircrack-ng.org/doku.php?id=airmon-ng"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Analysis of network attacks and defense",
+  "qs": [
+   {
+    "id": "security-38",
+    "n": "38",
+    "t": "What do BSSID, ESSID, and STATION mean in Airodump-ng output? Explain the differences.",
+    "a": [
+     [
+      "BSSID and ESSID",
+      "A BSSID identifies a specific Wi-Fi basic service set and is typically a MAC address associated with an access point radio or virtual network. An ESSID is the network name. Several access points can advertise the same name with distinct BSSIDs."
+     ],
+     [
+      "STATION",
+      "STATION is the MAC address of an observed Wi-Fi station, typically a client. The output can show its associated BSSID if known. A station can also appear with no observed association. Randomised MAC addresses limit persistent identification."
+     ]
+    ],
+    "m": [
+     [
+      "BSSID and ESSID",
+      "Which access point? Which network name?",
+      "Which field can be shared by multiple access points advertising the same network name?"
+     ],
+     [
+      "STATION",
+      "Which client or other station was observed?",
+      "Which field typically shows a client device's observed MAC address?"
+     ]
+    ],
+    "f": [
+     "Which access point? Which network name?",
+     "Which client or other station was observed?"
+    ],
+    "c": [
+     [
+      "Which field can be shared by multiple access points advertising the same network name?",
+      "ESSID",
+      [],
+      "A BSSID identifies a specific Wi-Fi basic service set and is typically a MAC address associated with an access point radio or virtual network. An ESSID is the network name. Several access points can advertise the same name with distinct BSSIDs.",
+      "BSSID and ESSID"
+     ],
+     [
+      "Which field typically shows a client device's observed MAC address?",
+      "STATION",
+      [],
+      "STATION is the MAC address of an observed Wi-Fi station, typically a client. The output can show its associated BSSID if known. A station can also appear with no observed association. Randomised MAC addresses limit persistent identification.",
+      "STATION"
+     ]
+    ],
+    "links": [
+     [
+      "Aircrack-ng · Airodump-ng reference",
+      "https://aircrack-ng.org/doku.php?id=airodump-ng"
+     ]
+    ]
+   },
+   {
+    "id": "security-39",
+    "n": "39",
+    "t": "Compare DHCP starvation and DHCP spoofing. Explain their goals, how they work, and how to prevent them.",
+    "a": [
+     [
+      "Starvation",
+      "DHCP starvation aims to consume a legitimate server's available address pool with excessive lease requests. It primarily affects availability. Check lease counts and allocation failures against legitimate demand."
+     ],
+     [
+      "Spoofing",
+      "DHCP spoofing occurs when an unauthorised server offers clients network settings. An incorrect gateway or DNS server can redirect traffic or disrupt service. This differs from consuming the server's address pool."
+     ],
+     [
+      "Defence",
+      "Rate-limit DHCP messages at access ports where supported, monitor pool utilisation, and investigate unusual lease growth. DHCP snooping can block server replies received on ports that should not host a DHCP server."
+     ]
+    ],
+    "m": [
+     [
+      "Starvation",
+      "Exhaust leases → new clients cannot obtain addresses.",
+      "What resource does DHCP starvation exhaust?"
+     ],
+     [
+      "Spoofing",
+      "Rogue replies → clients receive false settings.",
+      "Which attack tries to supply false configuration?"
+     ],
+     [
+      "Defence",
+      "Rate-limit floods and restrict server replies.",
+      "Which switch feature can block DHCP server replies from untrusted ports?"
+     ]
+    ],
+    "f": [
+     "Exhaust leases → new clients cannot obtain addresses.",
+     "Rogue replies → clients receive false settings.",
+     "Rate-limit floods and restrict server replies."
+    ],
+    "c": [
+     [
+      "What resource does DHCP starvation exhaust?",
+      "The DHCP address pool",
+      [],
+      "DHCP starvation aims to consume a legitimate server's available address pool with excessive lease requests. It primarily affects availability. Check lease counts and allocation failures against legitimate demand.",
+      "Starvation"
+     ],
+     [
+      "Which attack tries to supply false configuration?",
+      "DHCP spoofing",
+      [],
+      "DHCP spoofing occurs when an unauthorised server offers clients network settings. An incorrect gateway or DNS server can redirect traffic or disrupt service. This differs from consuming the server's address pool.",
+      "Spoofing"
+     ],
+     [
+      "Which switch feature can block DHCP server replies from untrusted ports?",
+      "DHCP snooping",
+      [],
+      "Rate-limit DHCP messages at access ports where supported, monitor pool utilisation, and investigate unusual lease growth. DHCP snooping can block server replies received on ports that should not host a DHCP server.",
+      "Defence"
+     ]
+    ],
+    "links": [
+     [
+      "RFC 2131 · DHCP",
+      "https://www.rfc-editor.org/rfc/rfc2131.html"
+     ]
+    ]
+   },
+   {
+    "id": "security-40",
+    "n": "40",
+    "t": "In airodump-ng --channel 6 wlan0mon, how does choosing channel 6 affect the traffic you can see?",
+    "a": [
+     [
+      "Focus",
+      "The --channel 6 option selects channel 6 in the 2.4 GHz band. In a typical single-radio study capture, this keeps attention on frames the adapter can receive while tuned to that channel, improving continuity compared with hopping between channels."
+     ],
+     [
+      "Limits",
+      "A channel-6 capture does not show the full traffic on other channels or bands. Signal strength, interference, channel overlap, and adapter support also affect what is recorded. A device missing from this capture might still be present elsewhere."
+     ]
+    ],
+    "m": [
+     [
+      "Focus",
+      "Stay on one channel.",
+      "Which channel is selected?"
+     ],
+     [
+      "Limits",
+      "A capture is a partial view.",
+      "Does this capture establish that the other channels are empty?"
+     ]
+    ],
+    "f": [
+     "Stay on one channel.",
+     "A capture is a partial view."
+    ],
+    "c": [
+     [
+      "Which channel is selected?",
+      "Channel 6",
+      [],
+      "The --channel 6 option selects channel 6 in the 2.4 GHz band. In a typical single-radio study capture, this keeps attention on frames the adapter can receive while tuned to that channel, improving continuity compared with hopping between channels.",
+      "Focus"
+     ],
+     [
+      "Does this capture establish that the other channels are empty?",
+      "No",
+      [],
+      "A channel-6 capture does not show the full traffic on other channels or bands. Signal strength, interference, channel overlap, and adapter support also affect what is recorded. A device missing from this capture might still be present elsewhere.",
+      "Limits"
+     ]
+    ],
+    "links": [
+     [
+      "Aircrack-ng · Airodump-ng reference",
+      "https://aircrack-ng.org/doku.php?id=airodump-ng"
+     ]
+    ]
+   },
+   {
+    "id": "security-41",
+    "n": "41",
+    "t": "Explain each part of this command: airodump-ng --bssid 02:11:22:33:44:55 --channel 6 wlan0mon.",
+    "a": [
+     [
+      "Program and filter",
+      "airodump-ng is the wireless observation tool. --bssid 02:11:22:33:44:55 focuses the output on that example basic service set identifier. A BSSID usually distinguishes an access point's wireless cell, even when several cells share a network name."
+     ],
+     [
+      "Channel and interface",
+      "--channel 6 fixes the selected radio channel. wlan0mon is the interface name supplied to the tool, commonly a monitor interface. Together the options describe where the capture comes from and how the displayed results are focused."
+     ]
+    ],
+    "m": [
+     [
+      "Program and filter",
+      "Capture view → selected access point identifier.",
+      "What does the BSSID option select?"
+     ],
+     [
+      "Channel and interface",
+      "Radio channel → capture interface.",
+      "What does wlan0mon identify?"
+     ]
+    ],
+    "f": [
+     "Capture view → selected access point identifier.",
+     "Radio channel → capture interface."
+    ],
+    "c": [
+     [
+      "What does the BSSID option select?",
+      "A specific basic service set",
+      [],
+      "airodump-ng is the wireless observation tool. --bssid 02:11:22:33:44:55 focuses the output on that example basic service set identifier. A BSSID usually distinguishes an access point's wireless cell, even when several cells share a network name.",
+      "Program and filter"
+     ],
+     [
+      "What does wlan0mon identify?",
+      "The capture interface",
+      [],
+      "--channel 6 fixes the selected radio channel. wlan0mon is the interface name supplied to the tool, commonly a monitor interface. Together the options describe where the capture comes from and how the displayed results are focused.",
+      "Channel and interface"
+     ]
+    ],
+    "links": [
+     [
+      "Aircrack-ng · Airodump-ng reference",
+      "https://aircrack-ng.org/doku.php?id=airodump-ng"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Data protection and backup strategies",
+  "qs": [
+   {
+    "id": "security-42",
+    "n": "42",
+    "t": "Compare full, incremental, and differential backups.",
+    "a": [
+     [
+      "Full",
+      "A full backup copies all selected data. It is usually the largest backup and takes the most time to create, but restoring that snapshot needs only that full backup."
+     ],
+     [
+      "Incremental",
+      "An incremental backup copies what changed since the last backup in the chain. This usually reduces daily backup size. To restore the latest state, use the full backup and every later incremental in order."
+     ],
+     [
+      "Differential",
+      "A differential backup copies all changes since the last full backup, so it usually grows during the cycle. For a restore, use the full backup and the most recent differential."
+     ]
+    ],
+    "m": [
+     [
+      "Full",
+      "Everything in the selected scope.",
+      "Which backup type copies the entire selected dataset?"
+     ],
+     [
+      "Incremental",
+      "Changes since the last successful backup.",
+      "Which kind of backup needs the full chain for a restore?"
+     ],
+     [
+      "Differential",
+      "Changes since the last full backup.",
+      "What does a differential backup use as its reference point?"
+     ]
+    ],
+    "f": [
+     "Everything in the selected scope.",
+     "Changes since the last successful backup.",
+     "Changes since the last full backup."
+    ],
+    "c": [
+     [
+      "Which backup type copies the entire selected dataset?",
+      "Full backup",
+      [],
+      "A full backup copies all selected data. It is usually the largest backup and takes the most time to create, but restoring that snapshot needs only that full backup.",
+      "Full"
+     ],
+     [
+      "Which kind of backup needs the full chain for a restore?",
+      "Incremental",
+      [],
+      "An incremental backup copies what changed since the last backup in the chain. This usually reduces daily backup size. To restore the latest state, use the full backup and every later incremental in order.",
+      "Incremental"
+     ],
+     [
+      "What does a differential backup use as its reference point?",
+      "The last full backup",
+      [],
+      "A differential backup copies all changes since the last full backup, so it usually grows during the cycle. For a restore, use the full backup and the most recent differential.",
+      "Differential"
+     ]
+    ],
+    "links": [
+     [
+      "NIST SP 800-34 · Contingency planning",
+      "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final"
+     ]
+    ]
+   },
+   {
+    "id": "security-43",
+    "n": "43",
+    "t": "How do separate backup copies, limited access, and recovery tests help protect backups from ransomware?",
+    "a": [
+     [
+      "Separate copies",
+      "Keep an offline, isolated, or immutable backup so ransomware on the main system cannot reach and change every copy. Use versions because a recent backup may contain files that were already damaged."
+     ],
+     [
+      "Limited access",
+      "Give ordinary and production administrators only the backup access they need. Use separate accounts to manage backup retention and deletion, and protect them with strong authentication."
+     ],
+     [
+      "Recovery tests",
+      "Practise restoring critical systems and files into a safe environment. Verify that the restored data works, look for signs of compromise, and measure how long recovery takes. A backup that exists may still be unusable."
+     ]
+    ],
+    "m": [
+     [
+      "Separate copies",
+      "Keep a usable copy outside the attack's reach.",
+      "What kind of backup cannot normally be changed during its retention period?"
+     ],
+     [
+      "Limited access",
+      "Separate credentials and permissions.",
+      "Which access principle limits who can delete backups?"
+     ],
+     [
+      "Recovery tests",
+      "Prove you can restore clean data.",
+      "What test demonstrates that backed-up data can be recovered?"
+     ]
+    ],
+    "f": [
+     "Keep a usable copy outside the attack's reach.",
+     "Separate credentials and permissions.",
+     "Prove you can restore clean data."
+    ],
+    "c": [
+     [
+      "What kind of backup cannot normally be changed during its retention period?",
+      "An immutable backup",
+      [],
+      "Keep an offline, isolated, or immutable backup so ransomware on the main system cannot reach and change every copy. Use versions because a recent backup may contain files that were already damaged.",
+      "Separate copies"
+     ],
+     [
+      "Which access principle limits who can delete backups?",
+      "Least privilege",
+      [],
+      "Give ordinary and production administrators only the backup access they need. Use separate accounts to manage backup retention and deletion, and protect them with strong authentication.",
+      "Limited access"
+     ],
+     [
+      "What test demonstrates that backed-up data can be recovered?",
+      "A restore test",
+      [],
+      "Practise restoring critical systems and files into a safe environment. Verify that the restored data works, look for signs of compromise, and measure how long recovery takes. A backup that exists may still be unusable.",
+      "Recovery tests"
+     ]
+    ],
+    "links": [
+     [
+      "CISA · StopRansomware guide",
+      "https://www.cisa.gov/stopransomware/ransomware-guide"
+     ]
+    ]
+   },
+   {
+    "id": "security-44",
+    "n": "44",
+    "t": "During an Ettercap test, two devices are connected to the same Wi-Fi network, but they cannot reach each other. Explain how client isolation and separate VLANs could cause this.",
+    "a": [
+     [
+      "Client isolation",
+      "An access point can block wireless clients from communicating directly with one another. Both devices may reach the internet and still be unable to connect to each other. Guest networks often use this design."
+     ],
+     [
+      "Separate VLANs",
+      "A network can place the devices in different VLANs, even when they use the same Wi-Fi name. Traffic between VLANs needs routing and must be allowed by policy. Confirm the intended network design with the administrator and compare the assigned networks in the lab record."
+     ]
+    ],
+    "m": [
+     [
+      "Client isolation",
+      "Same Wi-Fi → no direct client communication.",
+      "Which feature blocks direct traffic between wireless clients on the same network?"
+     ],
+     [
+      "Separate VLANs",
+      "Same network name can hide different broadcast domains.",
+      "What is typically needed to pass traffic between VLANs?"
+     ]
+    ],
+    "f": [
+     "Same Wi-Fi → no direct client communication.",
+     "Same network name can hide different broadcast domains."
+    ],
+    "c": [
+     [
+      "Which feature blocks direct traffic between wireless clients on the same network?",
+      "Client isolation",
+      [],
+      "An access point can block wireless clients from communicating directly with one another. Both devices may reach the internet and still be unable to connect to each other. Guest networks often use this design.",
+      "Client isolation"
+     ],
+     [
+      "What is typically needed to pass traffic between VLANs?",
+      "Routing",
+      [],
+      "A network can place the devices in different VLANs, even when they use the same Wi-Fi name. Traffic between VLANs needs routing and must be allowed by policy. Confirm the intended network design with the administrator and compare the assigned networks in the lab record.",
+      "Separate VLANs"
+     ]
+    ],
+    "links": [
+     [
+      "Cisco Meraki · Wireless client isolation",
+      "https://documentation.meraki.com/Wireless/Operate_and_Maintain/How_Tos/Firewall_and_Traffic_Shaping/Wireless_Client_Isolation"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Cyber threat management",
+  "qs": [
+   {
+    "id": "security-45",
+    "n": "45",
+    "t": "What is Airgeddon? How is it used to check wireless network security?",
+    "a": [
+     [
+      "What it is",
+      "Airgeddon is a script that brings multiple wireless auditing tools together through a menu. In a controlled assessment, it can help document what a test radio observes and evaluate how a wireless configuration behaves against the agreed scope."
+     ],
+     [
+      "What to report",
+      "A defensive report can note weak or outdated Wi-Fi security settings, missing management-frame protection where relevant, and incompatible equipment. Confirm findings against the access point's own configuration and recommend controls such as current security modes and firmware updates."
+     ]
+    ],
+    "m": [
+     [
+      "What it is",
+      "Linux wireless auditing toolset.",
+      "What kind of network does Airgeddon focus on?"
+     ],
+     [
+      "What to report",
+      "Observed setting → risk → recommended control.",
+      "What trusted source can confirm a setting inferred from an observation?"
+     ]
+    ],
+    "f": [
+     "Linux wireless auditing toolset.",
+     "Observed setting → risk → recommended control."
+    ],
+    "c": [
+     [
+      "What kind of network does Airgeddon focus on?",
+      "Wireless networks",
+      [],
+      "Airgeddon is a script that brings multiple wireless auditing tools together through a menu. In a controlled assessment, it can help document what a test radio observes and evaluate how a wireless configuration behaves against the agreed scope.",
+      "What it is"
+     ],
+     [
+      "What trusted source can confirm a setting inferred from an observation?",
+      "The access point configuration",
+      [],
+      "A defensive report can note weak or outdated Wi-Fi security settings, missing management-frame protection where relevant, and incompatible equipment. Confirm findings against the access point's own configuration and recommend controls such as current security modes and firmware updates.",
+      "What to report"
+     ]
+    ],
+    "links": [
+     [
+      "Airgeddon project · Overview",
+      "https://github.com/v1s1t0r1sh3r3/airgeddon"
+     ],
+     [
+      "NIST IR 8235 · Wireless security and management frame protection",
+      "https://doi.org/10.6028/NIST.IR.8235"
+     ]
+    ]
+   },
+   {
+    "id": "security-46",
+    "n": "46",
+    "t": "What is monitor mode in a wireless network? Why is it important during a security test with Airgeddon?",
+    "a": [
+     [
+      "Monitor mode",
+      "Monitor mode allows a supported adapter and driver to report wireless frames it can receive on the tuned channel, including management frames. The capture is limited by radio conditions, hardware, and whether the relevant channel is being monitored."
+     ],
+     [
+      "Why it matters",
+      "For authorised defensive testing, observations can help identify advertised access points, channels, and security capabilities. A capture showing encrypted data frames does not automatically reveal their contents."
+     ]
+    ],
+    "m": [
+     [
+      "Monitor mode",
+      "Observe Wi-Fi frames without associating.",
+      "Does the adapter need to join the access point to observe its beacons in monitor mode?"
+     ],
+     [
+      "Why it matters",
+      "See how the radio environment behaves.",
+      "Which Wi-Fi mode is normally used for this passive radio observation?"
+     ]
+    ],
+    "f": [
+     "Observe Wi-Fi frames without associating.",
+     "See how the radio environment behaves."
+    ],
+    "c": [
+     [
+      "Does the adapter need to join the access point to observe its beacons in monitor mode?",
+      "No",
+      [],
+      "Monitor mode allows a supported adapter and driver to report wireless frames it can receive on the tuned channel, including management frames. The capture is limited by radio conditions, hardware, and whether the relevant channel is being monitored.",
+      "Monitor mode"
+     ],
+     [
+      "Which Wi-Fi mode is normally used for this passive radio observation?",
+      "Monitor mode",
+      [],
+      "For authorised defensive testing, observations can help identify advertised access points, channels, and security capabilities. A capture showing encrypted data frames does not automatically reveal their contents.",
+      "Why it matters"
+     ]
+    ],
+    "links": [
+     [
+      "Airgeddon project · Overview",
+      "https://github.com/v1s1t0r1sh3r3/airgeddon"
+     ],
+     [
+      "Aircrack-ng · Airmon-ng reference",
+      "https://aircrack-ng.org/doku.php?id=airmon-ng"
+     ]
+    ]
+   },
+   {
+    "id": "security-47",
+    "n": "47",
+    "t": "What is the purpose of the four-way handshake in WPA/WPA2-Personal networks?",
+    "a": [
+     [
+      "Shared basis",
+      "After the client and access point associate, the four-message handshake confirms that both sides possess matching master key material derived from the agreed credentials. The password itself is not sent in the handshake."
+     ],
+     [
+      "Session keys",
+      "The client and access point exchange fresh values and derive a pairwise session key. They confirm installation and distribute group key information where applicable. This enables protected data communication for the session."
+     ]
+    ],
+    "m": [
+     [
+      "Shared basis",
+      "Confirm both sides hold the expected key material.",
+      "How many messages are in the handshake?"
+     ],
+     [
+      "Session keys",
+      "Derive fresh keys and install them.",
+      "What does the handshake establish for subsequent data traffic?"
+     ]
+    ],
+    "f": [
+     "Confirm both sides hold the expected key material.",
+     "Derive fresh keys and install them."
+    ],
+    "c": [
+     [
+      "How many messages are in the handshake?",
+      "Four",
+      [],
+      "After the client and access point associate, the four-message handshake confirms that both sides possess matching master key material derived from the agreed credentials. The password itself is not sent in the handshake.",
+      "Shared basis"
+     ],
+     [
+      "What does the handshake establish for subsequent data traffic?",
+      "Session keys",
+      [],
+      "The client and access point exchange fresh values and derive a pairwise session key. They confirm installation and distribute group key information where applicable. This enables protected data communication for the session.",
+      "Session keys"
+     ]
+    ],
+    "links": [
+     [
+      "NIST IR 8235 · Wireless security and management frame protection",
+      "https://doi.org/10.6028/NIST.IR.8235"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Security monitoring and audit",
+  "qs": [
+   {
+    "id": "security-48",
+    "n": "48",
+    "t": "What is the difference between a security event and a security incident? Give examples.",
+    "a": [
+     [
+      "Event",
+      "A security event is something observable that may be relevant to security. Examples include a failed login, a blocked connection, or a change to a permission. Logging an event gives an investigator a record to review."
+     ],
+     [
+      "Incident",
+      "A security incident involves actual or imminent harm or a violation of security policy. Many failed logins followed by confirmed unauthorised use of an account can be treated as an incident. Context and evidence determine when a set of events warrants a response."
+     ]
+    ],
+    "m": [
+     [
+      "Event",
+      "An observed occurrence.",
+      "What is one failed login initially classified as?"
+     ],
+     [
+      "Incident",
+      "An occurrence that threatens or violates security.",
+      "What is confirmed unauthorised use of an account classified as?"
+     ]
+    ],
+    "f": [
+     "An observed occurrence.",
+     "An occurrence that threatens or violates security."
+    ],
+    "c": [
+     [
+      "What is one failed login initially classified as?",
+      "A security event",
+      [],
+      "A security event is something observable that may be relevant to security. Examples include a failed login, a blocked connection, or a change to a permission. Logging an event gives an investigator a record to review.",
+      "Event"
+     ],
+     [
+      "What is confirmed unauthorised use of an account classified as?",
+      "A security incident",
+      [],
+      "A security incident involves actual or imminent harm or a violation of security policy. Many failed logins followed by confirmed unauthorised use of an account can be treated as an incident. Context and evidence determine when a set of events warrants a response.",
+      "Incident"
+     ]
+    ],
+    "links": [
+     [
+      "NIST SP 800-61r3 · Incident response",
+      "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+     ]
+    ]
+   },
+   {
+    "id": "security-49",
+    "n": "49",
+    "t": "How does a deauthentication attack affect the availability of a wireless network?",
+    "a": [
+     [
+      "Effect",
+      "A deauthentication frame can tell a Wi-Fi client or access point that an association is ending. Forged or abusive deauthentication can repeatedly disconnect clients, interrupting traffic, calls, or other services. The primary security impact is availability."
+     ],
+     [
+      "Defence",
+      "Protected Management Frames help defend against forged deauthentication for established protected associations when supported and required. Review wireless logs and check for coverage or roaming problems, which can also interrupt a connection."
+     ]
+    ],
+    "m": [
+     [
+      "Effect",
+      "Disconnect → reconnect → interruption.",
+      "Which part of the CIA triad is affected directly?"
+     ],
+     [
+      "Defence",
+      "Protect eligible management frames and investigate disruptions.",
+      "Which Wi-Fi feature protects eligible management frames?"
+     ]
+    ],
+    "f": [
+     "Disconnect → reconnect → interruption.",
+     "Protect eligible management frames and investigate disruptions."
+    ],
+    "c": [
+     [
+      "Which part of the CIA triad is affected directly?",
+      "Availability",
+      [],
+      "A deauthentication frame can tell a Wi-Fi client or access point that an association is ending. Forged or abusive deauthentication can repeatedly disconnect clients, interrupting traffic, calls, or other services. The primary security impact is availability.",
+      "Effect"
+     ],
+     [
+      "Which Wi-Fi feature protects eligible management frames?",
+      "Protected Management Frames",
+      [],
+      "Protected Management Frames help defend against forged deauthentication for established protected associations when supported and required. Review wireless logs and check for coverage or roaming problems, which can also interrupt a connection.",
+      "Defence"
+     ]
+    ],
+    "links": [
+     [
+      "NIST IR 8235 · Wireless security and management frame protection",
+      "https://doi.org/10.6028/NIST.IR.8235"
+     ]
+    ]
+   },
+   {
+    "id": "security-50",
+    "n": "50",
+    "t": "What is BeEF (Browser Exploitation Framework)? How is it used to check browser security?",
+    "a": [
+     [
+      "What it is",
+      "BeEF helps demonstrate browser-context risks in a controlled assessment. A lab report can use its observations to discuss what a script running in a browser tab can see or change within its permissions."
+     ],
+     [
+      "Defensive value",
+      "A defensive review considers the affected page and user session, then checks controls such as current browser updates, safe handling of untrusted input, and a strong Content Security Policy. The aim is to connect browser-side behaviour to ways the site can reduce it."
+     ]
+    ],
+    "m": [
+     [
+      "What it is",
+      "A browser-focused security testing framework.",
+      "What environment does BeEF primarily focus on?"
+     ],
+     [
+      "Defensive value",
+      "Understand exposure → check preventive controls.",
+      "What browser policy can restrict which scripts a site may load?"
+     ]
+    ],
+    "f": [
+     "A browser-focused security testing framework.",
+     "Understand exposure → check preventive controls."
+    ],
+    "c": [
+     [
+      "What environment does BeEF primarily focus on?",
+      "The web browser",
+      [],
+      "BeEF helps demonstrate browser-context risks in a controlled assessment. A lab report can use its observations to discuss what a script running in a browser tab can see or change within its permissions.",
+      "What it is"
+     ],
+     [
+      "What browser policy can restrict which scripts a site may load?",
+      "Content Security Policy",
+      [],
+      "A defensive review considers the affected page and user session, then checks controls such as current browser updates, safe handling of untrusted input, and a strong Content Security Policy. The aim is to connect browser-side behaviour to ways the site can reduce it.",
+      "Defensive value"
+     ]
+    ],
+    "links": [
+     [
+      "BeEF project · Browser-focused framework",
+      "https://beefproject.github.io/beef/index.html"
+     ],
+     [
+      "MDN · Content Security Policy",
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP"
+     ]
+    ]
+   },
+   {
+    "id": "security-51",
+    "n": "51",
+    "t": "What does \"hook\" mean in BeEF? Explain the difference between a hooked browser and full control of an operating system.",
+    "a": [
+     [
+      "Hook",
+      "In BeEF terminology, a hooked browser is a browser context running the framework's script and communicating with its testing service. Any observed interaction is constrained by the page's origin, browser sandbox, and granted permissions."
+     ],
+     [
+      "OS control",
+      "Full operating-system control would mean access to resources outside the normal browser sandbox, such as system files or processes. The browser observation supports a finding about the application or session. Host-level compromise requires separate endpoint evidence."
+     ]
+    ],
+    "m": [
+     [
+      "Hook",
+      "A script running in a browser context.",
+      "What is running in the page when a browser is described as hooked?"
+     ],
+     [
+      "OS control",
+      "Broader privileges need separate evidence.",
+      "Which boundary limits what activity in a browser page can directly access?"
+     ]
+    ],
+    "f": [
+     "A script running in a browser context.",
+     "Broader privileges need separate evidence."
+    ],
+    "c": [
+     [
+      "What is running in the page when a browser is described as hooked?",
+      "A script",
+      [],
+      "In BeEF terminology, a hooked browser is a browser context running the framework's script and communicating with its testing service. Any observed interaction is constrained by the page's origin, browser sandbox, and granted permissions.",
+      "Hook"
+     ],
+     [
+      "Which boundary limits what activity in a browser page can directly access?",
+      "The browser sandbox",
+      [],
+      "Full operating-system control would mean access to resources outside the normal browser sandbox, such as system files or processes. The browser observation supports a finding about the application or session. Host-level compromise requires separate endpoint evidence.",
+      "OS control"
+     ]
+    ],
+    "links": [
+     [
+      "BeEF project · Browser-focused framework",
+      "https://beefproject.github.io/beef/index.html"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Advanced defense strategies and practical training",
+  "qs": [
+   {
+    "id": "security-52",
+    "n": "52",
+    "t": "How can the browser threats shown with BeEF affect confidentiality, integrity, and availability? Give examples.",
+    "a": [
+     [
+      "Confidentiality",
+      "A script running in a compromised page could read information visible to that page, such as personal details rendered in a portal. The impact depends on the browser context and the user's session."
+     ],
+     [
+      "Integrity",
+      "A script could change the displayed instructions in a page or alter a form before submission. These changes can make the user act on false information or submit an unintended value."
+     ],
+     [
+      "Availability",
+      "Malicious browser-side activity could make a page unresponsive or prevent normal interaction with a form. Patch browsers and protect the application against untrusted scripts to reduce exposure."
+     ]
+    ],
+    "m": [
+     [
+      "Confidentiality",
+      "Can someone see data they should not see?",
+      "Which principle is affected if private data visible on a page is exposed?"
+     ],
+     [
+      "Integrity",
+      "Can someone change what the user sees or submits?",
+      "Which principle is affected when a displayed value changes without permission?"
+     ],
+     [
+      "Availability",
+      "Can the user still use the service?",
+      "Which principle is affected if the page becomes unusable?"
+     ]
+    ],
+    "f": [
+     "Can someone see data they should not see?",
+     "Can someone change what the user sees or submits?",
+     "Can the user still use the service?"
+    ],
+    "c": [
+     [
+      "Which principle is affected if private data visible on a page is exposed?",
+      "Confidentiality",
+      [],
+      "A script running in a compromised page could read information visible to that page, such as personal details rendered in a portal. The impact depends on the browser context and the user's session.",
+      "Confidentiality"
+     ],
+     [
+      "Which principle is affected when a displayed value changes without permission?",
+      "Integrity",
+      [],
+      "A script could change the displayed instructions in a page or alter a form before submission. These changes can make the user act on false information or submit an unintended value.",
+      "Integrity"
+     ],
+     [
+      "Which principle is affected if the page becomes unusable?",
+      "Availability",
+      [],
+      "Malicious browser-side activity could make a page unresponsive or prevent normal interaction with a form. Patch browsers and protect the application against untrusted scripts to reduce exposure.",
+      "Availability"
+     ]
+    ],
+    "links": [
+     [
+      "BeEF project · Browser-focused framework",
+      "https://beefproject.github.io/beef/index.html"
+     ],
+     [
+      "MDN · Content Security Policy",
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP"
+     ]
+    ]
+   },
+   {
+    "id": "security-53",
+    "n": "53",
+    "t": "What is Airmon-ng, how is it used in wireless network security tests?",
+    "a": [
+     [
+      "Role",
+      "Airmon-ng is a utility in Aircrack-ng. It shows wireless interface information and manages the change between normal client use and monitor mode on supported systems."
+     ],
+     [
+      "Defensive practice",
+      "In an authorised assessment, an examiner may confirm which adapter and driver are in use, review monitor-mode support, and document whether the recorded traffic matches the intended channel. After the exercise, verify the adapter is back in ordinary managed operation."
+     ]
+    ],
+    "m": [
+     [
+      "Role",
+      "Inspect the adapter and manage its mode.",
+      "Which suite includes Airmon-ng?"
+     ],
+     [
+      "Defensive practice",
+      "Check the setup → observe → restore the connection.",
+      "Which mode should be available again after monitoring ends?"
+     ]
+    ],
+    "f": [
+     "Inspect the adapter and manage its mode.",
+     "Check the setup → observe → restore the connection."
+    ],
+    "c": [
+     [
+      "Which suite includes Airmon-ng?",
+      "Aircrack-ng",
+      [],
+      "Airmon-ng is a utility in Aircrack-ng. It shows wireless interface information and manages the change between normal client use and monitor mode on supported systems.",
+      "Role"
+     ],
+     [
+      "Which mode should be available again after monitoring ends?",
+      "Managed mode",
+      [],
+      "In an authorised assessment, an examiner may confirm which adapter and driver are in use, review monitor-mode support, and document whether the recorded traffic matches the intended channel. After the exercise, verify the adapter is back in ordinary managed operation.",
+      "Defensive practice"
+     ]
+    ],
+    "links": [
+     [
+      "Aircrack-ng · Airmon-ng reference",
+      "https://aircrack-ng.org/doku.php?id=airmon-ng"
+     ]
+    ]
+   },
+   {
+    "id": "security-54",
+    "n": "54",
+    "t": "What features must a wireless adapter and its driver support to use monitor mode?",
+    "a": [
+     [
+      "Hardware and driver",
+      "The adapter's radio and firmware must support the relevant Wi-Fi bands and channels. The driver must expose monitor mode to the operating system and deliver received 802.11 frames to a capture application. Driver and firmware versions can affect that support."
+     ],
+     [
+      "Capability checks",
+      "Check the exact chipset, driver, interface mode, and channel or band. Monitor mode is a receive capability. Packet injection is a separate feature and does not follow automatically from having monitor mode."
+     ]
+    ],
+    "m": [
+     [
+      "Hardware and driver",
+      "Both must expose monitor operation.",
+      "Which software component exposes monitor mode to the operating system?"
+     ],
+     [
+      "Capability checks",
+      "Check channel support and actual mode.",
+      "Does monitor support guarantee packet injection support?"
+     ]
+    ],
+    "f": [
+     "Both must expose monitor operation.",
+     "Check channel support and actual mode."
+    ],
+    "c": [
+     [
+      "Which software component exposes monitor mode to the operating system?",
+      "The driver",
+      [],
+      "The adapter's radio and firmware must support the relevant Wi-Fi bands and channels. The driver must expose monitor mode to the operating system and deliver received 802.11 frames to a capture application. Driver and firmware versions can affect that support.",
+      "Hardware and driver"
+     ],
+     [
+      "Does monitor support guarantee packet injection support?",
+      "No",
+      [],
+      "Check the exact chipset, driver, interface mode, and channel or band. Monitor mode is a receive capability. Packet injection is a separate feature and does not follow automatically from having monitor mode.",
+      "Capability checks"
+     ]
+    ],
+    "links": [
+     [
+      "Aircrack-ng · Airmon-ng reference",
+      "https://aircrack-ng.org/doku.php?id=airmon-ng"
+     ]
+    ]
+   },
+   {
+    "id": "security-55",
+    "n": "55",
+    "t": "How can network management processes cause problems for Airmon-ng?",
+    "a": [
+     [
+      "Cause",
+      "Network managers and Wi-Fi supplicants try to maintain ordinary connectivity. They may change the channel, restore managed mode, or reconnect another interface using the same physical adapter. These actions can conflict with a monitor-mode observation setup."
+     ],
+     [
+      "Diagnosis",
+      "Check which processes manage the interface and whether mode or channel changes match missing data in a lab trace. Use the lab's approved adapter arrangement and verify ordinary connectivity returns after the test."
+     ]
+    ],
+    "m": [
+     [
+      "Cause",
+      "Normal connection management competes for the radio.",
+      "What resource can both the network manager and monitor interface compete for?"
+     ],
+     [
+      "Diagnosis",
+      "Compare intended settings with observed changes.",
+      "What two interface settings are most useful to compare?"
+     ]
+    ],
+    "f": [
+     "Normal connection management competes for the radio.",
+     "Compare intended settings with observed changes."
+    ],
+    "c": [
+     [
+      "What resource can both the network manager and monitor interface compete for?",
+      "The wireless radio",
+      [],
+      "Network managers and Wi-Fi supplicants try to maintain ordinary connectivity. They may change the channel, restore managed mode, or reconnect another interface using the same physical adapter. These actions can conflict with a monitor-mode observation setup.",
+      "Cause"
+     ],
+     [
+      "What two interface settings are most useful to compare?",
+      "Mode and channel",
+      [],
+      "Check which processes manage the interface and whether mode or channel changes match missing data in a lab trace. Use the lab's approved adapter arrangement and verify ordinary connectivity returns after the test.",
+      "Diagnosis"
+     ]
+    ],
+    "links": [
+     [
+      "Aircrack-ng · Airmon-ng reference",
+      "https://aircrack-ng.org/doku.php?id=airmon-ng"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Federated identity and Single Sign-On (SSO) technologies",
+  "qs": [
+   {
+    "id": "security-56",
+    "n": "56",
+    "t": "What is the difference between monitor mode and packet injection?",
+    "a": [
+     [
+      "Monitor mode",
+      "Monitor mode lets an adapter report compatible wireless frames it receives on its tuned channel, even without normal association. It is used to observe wireless activity."
+     ],
+     [
+      "Packet injection",
+      "Packet injection means transmitting software-supplied wireless frames rather than relying only on ordinary managed-mode traffic. It is a separate adapter and driver capability. A device may support monitor mode without supporting injection."
+     ]
+    ],
+    "m": [
+     [
+      "Monitor mode",
+      "Receive and observe.",
+      "Which capability is concerned with receiving frames?"
+     ],
+     [
+      "Packet injection",
+      "Transmit frames constructed by software.",
+      "Which capability is concerned with transmitting software-supplied frames?"
+     ]
+    ],
+    "f": [
+     "Receive and observe.",
+     "Transmit frames constructed by software."
+    ],
+    "c": [
+     [
+      "Which capability is concerned with receiving frames?",
+      "Monitor mode",
+      [],
+      "Monitor mode lets an adapter report compatible wireless frames it receives on its tuned channel, even without normal association. It is used to observe wireless activity.",
+      "Monitor mode"
+     ],
+     [
+      "Which capability is concerned with transmitting software-supplied frames?",
+      "Packet injection",
+      [],
+      "Packet injection means transmitting software-supplied wireless frames rather than relying only on ordinary managed-mode traffic. It is a separate adapter and driver capability. A device may support monitor mode without supporting injection.",
+      "Packet injection"
+     ]
+    ],
+    "links": [
+     [
+      "Aircrack-ng · Airmon-ng reference",
+      "https://aircrack-ng.org/doku.php?id=airmon-ng"
+     ]
+    ]
+   },
+   {
+    "id": "security-57",
+    "n": "57",
+    "t": "What is the difference between managed mode and monitor mode on a wireless adapter?",
+    "a": [
+     [
+      "Managed mode",
+      "Managed mode is typical client operation. The adapter associates with an access point, authenticates as required, and exchanges traffic for that connection. This is the mode usually used to browse the internet over Wi-Fi."
+     ],
+     [
+      "Monitor mode",
+      "Monitor mode delivers frames that the adapter can receive on the selected channel without requiring the usual client association. It supports wireless observation, including some management and control traffic. Encrypted payloads can remain unreadable."
+     ]
+    ],
+    "m": [
+     [
+      "Managed mode",
+      "Join a network and send normal client traffic.",
+      "Which mode joins an access point as a normal client?"
+     ],
+     [
+      "Monitor mode",
+      "Observe radio frames on the tuned channel.",
+      "Which mode is designed for wireless frame observation?"
+     ]
+    ],
+    "f": [
+     "Join a network and send normal client traffic.",
+     "Observe radio frames on the tuned channel."
+    ],
+    "c": [
+     [
+      "Which mode joins an access point as a normal client?",
+      "Managed mode",
+      [],
+      "Managed mode is typical client operation. The adapter associates with an access point, authenticates as required, and exchanges traffic for that connection. This is the mode usually used to browse the internet over Wi-Fi.",
+      "Managed mode"
+     ],
+     [
+      "Which mode is designed for wireless frame observation?",
+      "Monitor mode",
+      [],
+      "Monitor mode delivers frames that the adapter can receive on the selected channel without requiring the usual client association. It supports wireless observation, including some management and control traffic. Encrypted payloads can remain unreadable.",
+      "Monitor mode"
+     ]
+    ],
+    "links": [
+     [
+      "Aircrack-ng · Airmon-ng reference",
+      "https://aircrack-ng.org/doku.php?id=airmon-ng"
+     ]
+    ]
+   },
+   {
+    "id": "security-58",
+    "n": "58",
+    "t": "What is DNS spoofing and what risks can it create when a user is sent to a fake server?",
+    "a": [
+     [
+      "Mechanism",
+      "DNS spoofing is supplying false information about which IP address belongs to a hostname. A client that accepts the false answer can connect to the wrong endpoint, even if the user typed the intended domain name."
+     ],
+     [
+      "Risk and protection",
+      "A fake server might request login details, mislead the user, or make the real service unavailable. Correct HTTPS certificate validation helps the browser confirm the server's identity. DNSSEC validation can help detect forged DNS data for signed zones."
+     ]
+    ],
+    "m": [
+     [
+      "Mechanism",
+      "False name resolution → wrong address.",
+      "What does a false DNS answer change?"
+     ],
+     [
+      "Risk and protection",
+      "A fake site may steal data or disrupt service.",
+      "What check helps browsers authenticate the HTTPS server?"
+     ]
+    ],
+    "f": [
+     "False name resolution → wrong address.",
+     "A fake site may steal data or disrupt service."
+    ],
+    "c": [
+     [
+      "What does a false DNS answer change?",
+      "The resolved IP address",
+      [],
+      "DNS spoofing is supplying false information about which IP address belongs to a hostname. A client that accepts the false answer can connect to the wrong endpoint, even if the user typed the intended domain name.",
+      "Mechanism"
+     ],
+     [
+      "What check helps browsers authenticate the HTTPS server?",
+      "Certificate validation",
+      [],
+      "A fake server might request login details, mislead the user, or make the real service unavailable. Correct HTTPS certificate validation helps the browser confirm the server's identity. DNSSEC validation can help detect forged DNS data for signed zones.",
+      "Risk and protection"
+     ]
+    ],
+    "links": [
+     [
+      "RFC 4033 · DNS security introduction",
+      "https://www.rfc-editor.org/rfc/rfc4033.html"
+     ],
+     [
+      "RFC 8446 · TLS 1.3",
+      "https://www.rfc-editor.org/rfc/rfc8446.html"
+     ]
+    ]
+   },
+   {
+    "id": "security-59",
+    "n": "59",
+    "t": "What is packet sniffing in Bettercap and what information can be seen in HTTP traffic and HTTPS traffic?",
+    "a": [
+     [
+      "Packet observation",
+      "Packet sniffing is observing network packets available to a capture tool. The capture point, protocol, and network design affect what the observer can actually see. Analyse only authorised records in the exam scenario."
+     ],
+     [
+      "HTTP",
+      "Ordinary HTTP lacks TLS protection. A passive observer with visibility of the traffic may read request paths, headers, bodies, and any information sent in plaintext."
+     ],
+     [
+      "HTTPS",
+      "HTTPS uses TLS to protect HTTP content, including paths, cookies, and bodies, against passive observation. IP addresses, ports, timing, and traffic sizes can remain visible. Hostname visibility depends on DNS and TLS deployment, so an encrypted connection still has observable metadata."
+     ]
+    ],
+    "m": [
+     [
+      "Packet observation",
+      "What traffic is visible at the capture point?",
+      "What controls which packets are available to observe?"
+     ],
+     [
+      "HTTP",
+      "Plaintext content may be readable.",
+      "Which protocol can expose request bodies as plaintext?"
+     ],
+     [
+      "HTTPS",
+      "Encrypted application content, visible connection metadata.",
+      "Name one detail usually visible during passive HTTPS observation."
+     ]
+    ],
+    "f": [
+     "What traffic is visible at the capture point?",
+     "Plaintext content may be readable.",
+     "Encrypted application content, visible connection metadata."
+    ],
+    "c": [
+     [
+      "What controls which packets are available to observe?",
+      "The capture point",
+      [],
+      "Packet sniffing is observing network packets available to a capture tool. The capture point, protocol, and network design affect what the observer can actually see. Analyse only authorised records in the exam scenario.",
+      "Packet observation"
+     ],
+     [
+      "Which protocol can expose request bodies as plaintext?",
+      "HTTP",
+      [],
+      "Ordinary HTTP lacks TLS protection. A passive observer with visibility of the traffic may read request paths, headers, bodies, and any information sent in plaintext.",
+      "HTTP"
+     ],
+     [
+      "Name one detail usually visible during passive HTTPS observation.",
+      "Destination IP address",
+      [],
+      "HTTPS uses TLS to protect HTTP content, including paths, cookies, and bodies, against passive observation. IP addresses, ports, timing, and traffic sizes can remain visible. Hostname visibility depends on DNS and TLS deployment, so an encrypted connection still has observable metadata.",
+      "HTTPS"
+     ]
+    ],
+    "links": [
+     [
+      "RFC 8446 · TLS 1.3",
+      "https://www.rfc-editor.org/rfc/rfc8446.html"
+     ]
+    ]
+   },
+   {
+    "id": "security-60",
+    "n": "60",
+    "t": "What is the purpose of set net.show.meta true? How can the extra information help an investigation?",
+    "a": [
+     [
+      "Setting",
+      "set net.show.meta true tells Bettercap to include previously collected metadata in net.show. Depending on what was available, the output can include names and service clues alongside basic addresses."
+     ],
+     [
+      "Use it responsibly",
+      "Compare the metadata with a recorded lab asset list before saying a device is unexpected. A service advertisement or hostname can be missing, outdated, or misleading. Metadata is a starting point for investigation."
+     ]
+    ],
+    "m": [
+     [
+      "Setting",
+      "Turn on additional fields in the endpoint list.",
+      "Which value enables display of metadata?"
+     ],
+     [
+      "Use it responsibly",
+      "A useful lead needs another source.",
+      "What should you use to corroborate a device label?"
+     ]
+    ],
+    "f": [
+     "Turn on additional fields in the endpoint list.",
+     "A useful lead needs another source."
+    ],
+    "c": [
+     [
+      "Which value enables display of metadata?",
+      "true",
+      [],
+      "set net.show.meta true tells Bettercap to include previously collected metadata in net.show. Depending on what was available, the output can include names and service clues alongside basic addresses.",
+      "Setting"
+     ],
+     [
+      "What should you use to corroborate a device label?",
+      "A trusted inventory",
+      [],
+      "Compare the metadata with a recorded lab asset list before saying a device is unexpected. A service advertisement or hostname can be missing, outdated, or misleading. Metadata is a starting point for investigation.",
+      "Use it responsibly"
+     ]
+    ],
+    "links": [
+     [
+      "Bettercap · net.recon and metadata display",
+      "https://www.bettercap.org/modules/ethernet/netrecon/"
+     ]
+    ]
+   }
+  ]
+ }
+]}
 ];
-const ids = D[0].topics.flatMap(topic => topic.qs.map(q => q.id));
+const historyIds = D[0].topics.flatMap(topic => topic.qs.map(q => q.id));
+const ids = D.flatMap(subject => subject.topics.flatMap(topic => topic.qs.map(q => q.id)));
 const level = value => Math.max(0, Math.min(5, Math.trunc(Number(value) || 0)));
 const masteryLabels = ['Başlamamışam','Oxumuşam','Öyrənirəm','İpucu ilə','Sərbəst','İmtahana hazıram'];
 const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const wordKey = value => value.toLocaleLowerCase('az').normalize('NFC').replace(/[.,!?;:«»“”"']/g,'').replace(/[–—]/g,'-').replace(/\s*-\s*/g,'-').trim().replace(/\s+/g,' ');
+const wordKey = (value, locale = 'az') => value.toLocaleLowerCase(locale).normalize('NFC').replace(/[.,!?;:«»“”"']/g,'').replace(/[–—]/g,'-').replace(/\s*-\s*/g,'-').trim().replace(/\s+/g,' ');
 const normalizeProgress = input => {
   const mastery = {};
   if (input.masteryByQuestion && typeof input.masteryByQuestion === 'object') {
@@ -8206,7 +11906,8 @@ function submitQuiz(form){
   if(qz.ans!==null)return;
   const index=qz.ord[qz.n];
   qz.typed=form.elements.response.value.trim();
-  qz.ans=wordKey(qz.typed)===wordKey(cur().c[index][1]);
+  const locale = st.s === 1 ? 'en' : 'az';
+  qz.ans=wordKey(qz.typed,locale)===wordKey(cur().c[index][1],locale);
   if(qz.ans)qz.sc++;else qz.miss.push(index);
   render();
 }
@@ -8230,24 +11931,32 @@ function home(){
   return '<h1>Exam study hub</h1><p class="lead">Choose a subject. Every question comes with the written answer, a memory map, flashcards and a quiz.</p>'+
   D.map((s,i)=>{const n=cnt(s);return '<button class="card" onclick="go('+i+')"><span class="big">'+s.name+'</span><span class="mut">'+s.en+'</span><div class="mut" style="margin-top:8px">'+n+' of '+s.total+' questions added</div><div class="bar"><i style="width:'+(n/s.total*100)+'%"></i></div></button>'}).join('');
 }
+const englishMastery = ['Not started','Read','Learning','With cues','Independent','Exam ready'];
 function subject(){
   const s=D[st.s];
   let h='<h1>'+s.name+'</h1><p class="lead">'+cnt(s)+' of '+s.total+' questions added</p>';
   if(!s.topics.length)return h+'<div class="empty">No topics yet. They will show up here as we add them one by one.</div>';
-  s.topics.forEach((t,ti)=>{h+='<h2>'+t.title+'</h2>'+t.qs.map((q,qi)=>'<button class="card" onclick="go('+st.s+','+ti+','+qi+')"><span class="big" style="font-size:18px">'+q.n+'. '+esc(q.t)+'</span><span class="mut">'+q.c.length+' kart və test · '+masteryLabels[mastery(q)]+'</span></button>').join('')});
+  s.topics.forEach((t,ti)=>{h+='<h2>'+t.title+'</h2>'+t.qs.map((q,qi)=>'<button class="card" onclick="go('+st.s+','+ti+','+qi+')"><span class="big" style="font-size:18px">'+q.n+'. '+esc(q.t)+'</span><span class="mut">'+q.c.length+(st.s===1?' recall prompts · ':' kart və test · ')+(st.s===1?englishMastery:masteryLabels)[mastery(q)]+'</span></button>').join('')});
   return h;
 }
 function question(){
-  const q=cur(),tabs=[['answer','Cavab'],['map','Yaddaş xəritəsi'],['cards','Kartlar'],['quiz','Test'],['recall','Yada salma'],['paper','Əlyazma']];
+  const q=cur();
+  const english=st.s===1;
+  const copy=(en,az)=>english?en:az;
+  const tabs=[
+    ['answer',copy('Answer','Cavab')], ['map',copy('Memory map','Yaddaş xəritəsi')],
+    ['cards',copy('Flashcards','Kartlar')], ['quiz',copy('Quiz','Test')],
+    ['recall',copy('Recall','Yada salma')], ['paper',copy('Paper practice','Əlyazma')]
+  ];
   let h='<h1>'+esc(q.t)+'</h1><div class="mut">'+D[st.s].topics[st.t].title+'</div><div class="tabs" role="tablist">'+
   tabs.map(x=>'<button class="tab" role="tab" aria-selected="'+(st.tab===x[0])+'" onclick="tab(\''+x[0]+'\')">'+x[1]+'</button>').join('')+'</div>';
   if(st.tab==='answer'){
     const all=wc(q.a),core=wc(q.a.filter(x=>!x[2]));
-    h+='<div class="mut" style="margin-bottom:6px">'+all+' söz'+(all!==core?' ('+core+' söz əlavə hissəsiz)':'')+'</div><div class="read">'+
+    h+='<div class="mut" style="margin-bottom:6px">'+all+copy(' words',' söz')+(all!==core?' ('+core+' söz əlavə hissəsiz)':'')+'</div><div class="read">'+
     q.a.map(x=>'<h3>'+x[0]+(x[2]?'<span class="tag">optional</span>':'')+'</h3><p>'+x[1]+'</p>').join('')+'</div>'+
-    '<div class="facts"><h2>Əsas tarixlər, adlar və anlayışlar</h2><ul>'+q.f.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>';
+    '<div class="facts"><h2>'+copy('Key points','Əsas tarixlər, adlar və anlayışlar')+'</h2><ul>'+q.f.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>';
   }else if(st.tab==='map'){
-    h+='<p class="mut">Cavabı bu ardıcıllıqla qur. Vaxt və yer azdırsa, kəsik haşiyəli əlavə hissəni ötürə bilərsən.</p>'+
+    h+='<p class="mut">'+copy('Use these cues to rebuild the answer from memory.','Cavabı bu ardıcıllıqla qur. Vaxt və yer azdırsa, kəsik haşiyəli əlavə hissəni ötürə bilərsən.')+'</p>'+
     q.m.map(r=>'<div class="mrow'+(r[3]?' opt':'')+'"><div class="mh">'+r[0]+'</div><div class="md"><b>'+r[1]+'</b><span>'+r[2]+'</span></div></div>').join('');
   }else if(st.tab==='cards'){
     const c=q.c[fc.o[fc.i]];
@@ -8257,45 +11966,45 @@ function question(){
     '<div class="row"><button class="btn" onclick="fcMove(-1)">Previous</button><button class="btn main" onclick="fcFlip()">'+(fc.f?'Show question':'Show answer')+'</button><button class="btn" onclick="fcMove(1)">Next</button><span class="sp"></span>'+
     (fc.f?'':'<button class="btn" onclick="fc.h=true;render()">Hint</button>')+'<button class="btn" onclick="fcShuf()">'+(fc.sf?'Original order':'Shuffle')+'</button></div>';
   }else if(st.tab==='recall'){
-    h+='<div class="panel"><b>Mətnə baxmadan yada sal</b><p class="mut">Əvvəl hər abzası ucadan danış, sonra model cavabı açıb çatışmayan detalları yoxla.</p><div class="row">'+['Açar sözlər','Başlıqlar','İmtahan'].map((v,i)=>'<button class="btn '+(recallLevel===i?'main':'')+'" onclick="recallLevel='+i+';revealed=[];render()">'+v+'</button>').join('')+'</div></div>';
-    q.a.filter(x=>!x[2]).forEach((x,i)=>{h+='<div class="panel"><b>'+(recallLevel===2&&!revealed.includes(i)?'Abzas '+(i+1):x[0])+'</b><p>'+(revealed.includes(i)?x[1]:recallLevel===0?esc(q.m[i][1])+' · '+esc(q.m[i][2]):'')+'</p><button class="btn" onclick="revealed.includes('+i+')?revealed= revealed.filter(v=>v!=='+i+'):revealed.push('+i+');render()">'+(revealed.includes(i)?'Gizlət':'Göstər')+'</button></div>'});
+    h+='<div class="panel"><b>'+copy('Recall without looking','Mətnə baxmadan yada sal')+'</b><p class="mut">'+copy('Say or write each part, then reveal the answer and check what you missed.','Əvvəl hər abzası ucadan danış, sonra model cavabı açıb çatışmayan detalları yoxla.')+'</p><div class="row">'+(english?['Keywords','Headings','Exam']:['Açar sözlər','Başlıqlar','İmtahan']).map((v,i)=>'<button class="btn '+(recallLevel===i?'main':'')+'" onclick="recallLevel='+i+';revealed=[];render()">'+v+'</button>').join('')+'</div></div>';
+    q.a.filter(x=>!x[2]).forEach((x,i)=>{h+='<div class="panel"><b>'+(recallLevel===2&&!revealed.includes(i)?copy('Part ','Abzas ')+(i+1):x[0])+'</b><p>'+(revealed.includes(i)?x[1]:recallLevel===0?esc(q.m[i][1])+' · '+esc(q.m[i][2]):'')+'</p><button class="btn" onclick="revealed.includes('+i+')?revealed= revealed.filter(v=>v!=='+i+'):revealed.push('+i+');render()">'+(revealed.includes(i)?copy('Hide','Gizlət'):copy('Reveal','Göstər'))+'</button></div>'});
   }else if(st.tab==='paper'){
     const checklist=[
       ...q.m.filter(r=>!r[3]).map(r=>r[0]+' — '+r[1]),
-      'Hadisələri ardıcıllıqla yazdım və ən azı bir səbəb–nəticə əlaqəsi qurdum.',
-      'Əsas tarixləri, adları və anlayışları model cavabla tutuşdurdum.',
-      'Mətn bir A4 səhifəsinə sığır və əlyazmam oxunaqlıdır.'
+      copy('I answered every part of the question.','Hadisələri ardıcıllıqla yazdım və ən azı bir səbəb–nəticə əlaqəsi qurdum.'),
+      copy('I checked the terminology, examples and any calculations against the model answer.','Əsas tarixləri, adları və anlayışları model cavabla tutuşdurdum.'),
+      copy('My handwriting is clear and my reasoning is easy to follow.','Mətn bir A4 səhifəsinə sığır və əlyazmam oxunaqlıdır.')
     ];
-    h+='<div class="panel"><h2>Bir A4 səhifəsi</h2><p>Əvvəl mətnə baxmadan yaz, sonra cavabı açıb yoxla.</p><button class="btn" onclick="assessed=[];render()">Siyahını sıfırla</button></div><div class="panel"><b>Özünü yoxla</b>'+
+    h+='<div class="panel"><h2>'+copy('Write from memory','Bir A4 səhifəsi')+'</h2><p>'+copy('Write a complete answer by hand, then compare it with the model.','Əvvəl mətnə baxmadan yaz, sonra cavabı açıb yoxla.')+'</p><button class="btn" onclick="assessed=[];render()">'+copy('Reset checklist','Siyahını sıfırla')+'</button></div><div class="panel"><b>'+copy('Check your answer','Özünü yoxla')+'</b>'+
       checklist.map((x,i)=>'<label><input type="checkbox" '+(assessed.includes(i)?'checked':'')+' onchange="this.checked?assessed.push('+i+'):assessed=assessed.filter(v=>v!=='+i+');render()">'+esc(x)+'</label>').join('')+
-      '<p>'+assessed.length+' / '+checklist.length+' meyar yoxlanılıb.</p><button class="btn main" onclick="mark(5)">İmtahana hazıram</button></div>';
+      '<p>'+assessed.length+' / '+checklist.length+copy(' checked.',' meyar yoxlanılıb.')+'</p><button class="btn main" onclick="mark(5)">'+copy('Exam ready','İmtahana hazıram')+'</button></div>';
   }else{
     if(qz.n>=qz.ord.length){
       h+='<div class="exp"><div class="mut">Your score</div><div class="score">'+qz.sc+' / '+qz.ord.length+'</div>'+(qz.miss.length?'<p>You missed '+qz.miss.length+'. Review them now while they are fresh.</p>':'<p>Perfect round.</p>')+'</div><div class="row">'+(qz.miss.length?'<button class="btn main" onclick="retry()">Retry missed questions</button>':'')+'<button class="btn" onclick="initQz();render()">Start a new round</button></div>';
     }else{
       const c=q.c[qz.ord[qz.n]];
       h+='<div class="mut" style="margin-bottom:8px">Question '+(qz.n+1)+' of '+qz.ord.length+' · Score '+qz.sc+'</div><p style="font-size:19px;font-weight:600;margin:0 0 14px">'+c[0]+'</p>'+
-      (!qz.opts.length?'<form class="row" onsubmit="submitQuiz(this);return false"><input aria-label="Cavab" name="response" type="text" placeholder="Cavabı yaz" '+(qz.ans===null?'':'disabled')+' value="'+esc(qz.typed)+'"><button class="btn main" '+(qz.ans===null?'':'disabled')+'>Yoxla</button></form>':'')+
+      (!qz.opts.length?'<form class="row" onsubmit="submitQuiz(this);return false"><input aria-label="'+copy('Answer','Cavab')+'" name="response" type="text" placeholder="'+copy('Type your answer','Cavabı yaz')+'" '+(qz.ans===null?'':'disabled')+' value="'+esc(qz.typed)+'"><button class="btn main" '+(qz.ans===null?'':'disabled')+'>'+copy('Check','Yoxla')+'</button></form>':'')+
       qz.opts.map((o,k)=>{let cl='opt';if(qz.ans!==null){if(o===c[1])cl+=' ok';else if(k===qz.ans)cl+=' no';else cl+=' dim'}return '<button class="'+cl+'" '+(qz.ans!==null?'disabled':'')+' onclick="pick('+k+')">'+o+'</button>'}).join('');
-      if(qz.ans!==null){h+='<div class="exp"><b>'+(qz.manual||qz.ans===true||qz.opts[qz.ans]===c[1]?'Doğrudur.':'Cavabı müqayisə et.')+'</b> '+esc(c[3])+(qz.ans===false&&qz.typed&&!qz.manual?'<div><button class="btn" onclick="acceptQuizAnswer()">Cavabım eyni mənadadır</button></div>':'')+'</div><div class="row"><button class="btn main" onclick="nextQ()">'+(qz.n+1<qz.ord.length?'Next question':'See score')+'</button></div>'}
+      if(qz.ans!==null){h+='<div class="exp"><b>'+(qz.manual||qz.ans===true||qz.opts[qz.ans]===c[1]?copy('Correct.','Doğrudur.'):copy('Compare your answer.','Cavabı müqayisə et.'))+'</b> '+esc(c[3])+(qz.ans===false&&qz.typed&&!qz.manual?'<div><button class="btn" onclick="acceptQuizAnswer()">'+copy('My answer means the same thing','Cavabım eyni mənadadır')+'</button></div>':'')+'</div><div class="row"><button class="btn main" onclick="nextQ()">'+(qz.n+1<qz.ord.length?'Next question':'See score')+'</button></div>'}
     }
   }
-  const sources='<p class="mut">MÜHAZİRƏ-15-2026 · PDF səh. '+esc(q.p)+'</p>'+
+  const sources=(english ? (q.links?'<p class="mut">References</p>':'') : '<p class="mut">MÜHAZİRƏ-15-2026 · PDF səh. '+esc(q.p)+'</p>')+
     (q.note?'<p><strong>Mənbə qeydi.</strong> '+esc(q.note)+'</p>':'')+
     (q.links?'<ul>'+q.links.map(([label,url])=>'<li><a href="'+esc(url)+'">'+esc(label)+'</a></li>').join('')+'</ul>':'');
-  return h+'<div class="panel"><b>Bu sual üzrə hazırlıq</b><div class="row">'+masteryLabels.map((v,i)=>'<button class="btn '+(mastery(q)===i?'main':'')+'" aria-pressed="'+(mastery(q)===i)+'" onclick="mark('+i+')">'+v+'</button>').join('')+'</div>'+sources+'</div>';
+  return h+'<div class="panel"><b>'+copy('Mastery for this question','Bu sual üzrə hazırlıq')+'</b><div class="row">'+(english?englishMastery:masteryLabels).map((v,i)=>'<button class="btn '+(mastery(q)===i?'main':'')+'" aria-pressed="'+(mastery(q)===i)+'" onclick="mark('+i+')">'+v+'</button>').join('')+'</div>'+sources+'</div>';
 }
 function openBenchmark(){
   const index=D[0].topics.findIndex(topic=>topic.qs.some(q=>q.id==='03'));
   go(0,index,D[0].topics[index].qs.findIndex(q=>q.id==='03'));
 }
-function jump(k){if(k==='settings'){theme();return}st.settings=false;if(k==='home')go();else if(k==='questions')go(0);else {if(st.s!==0||st.q==null)openBenchmark();tab(k);window.scrollTo(0,0)}}
+function jump(k){if(k==='settings'){theme();return}st.settings=false;if(k==='home')go();else if(k==='questions')go(st.s??0);else {if(st.q==null){if(st.s===1)go(1,0,0);else openBenchmark();}tab(k);window.scrollTo(0,0)}}
 function navItems(mobile){const items=mobile?[['home','Home'],['questions','Questions'],['recall','Recall'],['paper','Paper'],['settings','Settings']]:[['home','Overview'],['questions','All questions'],['answer','Read answer'],['map','Memory map'],['cards','Flashcards'],['quiz','Quiz'],['recall','Active recall'],['paper','Paper practice'],['settings','Settings']];const active=st.settings?'settings':st.s==null?'home':st.q==null?'questions':st.tab;return items.map(([k,v])=>`<button class="nav ${active===k?'active':''}" ${active===k?'aria-current="page"':''} onclick="jump('${k}')">${v}</button>`).join('')}
 function render(){
  const body=st.settings?settings():st.s==null?home():st.q==null?subject():question();
  const days=Math.max(0,Math.ceil((new Date(2027,0,14)-new Date())/86400000));
- const hero=`<section class="hero"><div class="eyebrow">History edition / Personal study</div><h1>Prepare to write.</h1><p>14 January 2027 · 5 written answers · Exam tickets</p><button class="btn main" onclick="go(0)">Bütün 60 sualı aç</button></section><section class="stats"><div class="stat"><span class="mut">Answers ready</span><strong>${cnt(D[0])}/60</strong></div><div class="stat"><span class="mut">Exam ready</span><strong>${ids.filter(id=>progress.masteryByQuestion[id]===5).length}/60</strong></div><div class="stat"><span class="mut">Days left</span><strong>${days}</strong></div></section>`;
- app.innerHTML=`<div class="shell"><aside class="sidebar"><div class="brand">Study Hub.</div><div class="eyebrow">Your study notebook</div>${navItems(false)}<div class="sidefoot">History first · Information Security later<br>Personal edition</div></aside><main class="workspace"><header class="toolbar"><span class="eyebrow">Exam Study Hub / 03</span><div class="row"><button class="btn" onclick="theme()">Settings</button><button class="btn" onclick="backup()">Export</button><label class="btn">Import<input type="file" accept=".json" hidden onchange="restore(this)"></label></div></header>${st.settings?'':st.s==null?hero:crumbs()}${body}${!storageOK?'<p>Browser storage unavailable. Export progress manually.</p>':''}</main><nav class="bottomnav" aria-label="Mobile navigation">${navItems(true)}</nav></div>`;
+ const hero=`<section class="hero"><div class="eyebrow">History edition / Personal study</div><h1>Prepare to write.</h1><p>14 January 2027 · 5 written answers · Exam tickets</p><button class="btn main" onclick="go(0)">Bütün 60 sualı aç</button></section><section class="stats"><div class="stat"><span class="mut">Answers ready</span><strong>${cnt(D[0])}/60</strong></div><div class="stat"><span class="mut">Exam ready</span><strong>${historyIds.filter(id=>progress.masteryByQuestion[id]===5).length}/60</strong></div><div class="stat"><span class="mut">Days left</span><strong>${days}</strong></div></section>`;
+ app.innerHTML=`<div class="shell"><aside class="sidebar"><div class="brand">Study Hub.</div><div class="eyebrow">Your study notebook</div>${navItems(false)}<div class="sidefoot">History and Information Security<br>Personal edition</div></aside><main class="workspace"><header class="toolbar"><span class="eyebrow">Exam Study Hub / 03</span><div class="row"><button class="btn" onclick="theme()">Settings</button><button class="btn" onclick="backup()">Export</button><label class="btn">Import<input type="file" accept=".json" hidden onchange="restore(this)"></label></div></header>${st.settings?'':st.s==null?hero:crumbs()}${body}${!storageOK?'<p>Browser storage unavailable. Export progress manually.</p>':''}</main><nav class="bottomnav" aria-label="Mobile navigation">${navItems(true)}</nav></div>`;
 }
 document.addEventListener('keydown',e=>{
   if(st.settings||st.q==null||st.tab!=='cards'||e.target!==document.body)return;
